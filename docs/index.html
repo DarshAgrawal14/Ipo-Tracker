@@ -6,7 +6,7 @@
 <title>IPO Tracker</title>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#2563eb">
-<meta name="apple-touch-icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="IPO Tracker">
@@ -159,7 +159,7 @@ function detail(i){
   else if(!hi) note=`GMP <b class="${c}">${inr(v)}</b> per share — price band not announced yet.`;
   else if(cost!==null) note=`1 lot = ${lot} shares. At the ₹${hi} upper band you invest ₹${cost.toLocaleString("en-IN")}; at the ${inr(v)} GMP that lot is worth ≈₹${estVal.toLocaleString("en-IN")}${hi?` (${pct>=0?"+":""}${pct.toFixed(2)}% vs ₹${hi})`:""}.`;
   else note=`GMP <b class="${c}">${inr(v)}</b> per share. Lot size not announced yet, so per-lot P/L is not available.`;
-  const subs=i.subs?`<h3>Subscription</h3>${bars(i.subs)}`:`<h3>Subscription</h3><div class="note">${i.status==="upcoming"?`Bidding opens ${fmt(i.open)}.`.`"No subscription data yet."}</div>`;
+  const subs=i.subs?`<h3>Subscription</h3>${bars(i.subs)}`:`<h3>Subscription</h3><div class="note">${i.status==="upcoming"?`Bidding opens ${fmt(i.open)}.`:"No subscription data yet."}</div>`;
   return `<div class="grid">
     <div class="stat"><small>Price band</small><b>${band(i)}</b></div>
     <div class="stat"><small>Lot size</small><b>${lot?lot+" shares":"TBA"}</b></div>
