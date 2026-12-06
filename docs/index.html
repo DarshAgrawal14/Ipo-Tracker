@@ -4,6 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>IPO Tracker</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#2563eb">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="IPO Tracker">
 <style>
 :root{--bg:#f6f7f9;--card:#fff;--text:#14181f;--mut:#667085;--line:#e4e7ec;--acc:#2563eb;--good:#15803d;--bad:#b91c1c;--qib:#7c3aed;--nii:#d97706;--rii:#0891b2;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1218;--card:#181c25;--text:#eef0f4;--mut:#98a2b3;--line:#2a303c;--acc:#6b9bff;--good:#4ade80;--bad:#f87171}}
@@ -39,6 +45,10 @@ h3{font-size:14px;margin:14px 0 8px}
 .one{position:absolute;top:-2px;bottom:-2px;width:2px;background:var(--text);opacity:.5}
 .note{color:var(--mut);font-size:12px;margin-top:8px}
 .verdict{background:var(--bg);border-radius:10px;padding:10px;font-size:13px;margin-top:6px}
+.inst{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin-bottom:14px;font-size:13px}
+.inst button{border:0;background:var(--acc);color:#fff;font-weight:600;padding:8px 14px;border-radius:99px;cursor:pointer;font-size:13px}
+.inst .x{background:none;color:var(--mut);padding:4px 8px;font-size:16px}
+[hidden]{display:none!important}
 .foot{color:var(--mut);font-size:12px;margin:18px 0}
 </style>
 </head>
@@ -46,6 +56,7 @@ h3{font-size:14px;margin:14px 0 8px}
 <div class="wrap">
   <h1>Mainboard IPOs</h1>
   <div class="sub" id="upd"></div>
+  <div class="inst" id="inst" hidden><span id="insttxt"></span><span><button id="instbtn" hidden>Install</button><button class="x" id="instx" aria-label="Dismiss">✕</button></span></div>
   <div class="tabs" id="tabs"></div>
   <div class="sub">GMP source: <select id="src"></select> &nbsp; Show: <select id="unit"><option value="lot">Per lot</option><option value="share">Per share</option></select></div>
   <div id="list"></div>
@@ -115,7 +126,7 @@ function detail(i){
     <div class="stat"><small>Issue size</small><b>${i.size?"₹"+i.size+" Cr":"TBA"}</b></div>
     <div class="stat"><small>Open – Close</small><b>${fmt(i.open)} – ${fmt(i.close)}</b></div>
     <div class="stat"><small>Listing date</small><b>${fmt(i.listing)}</b></div></div>
-    <h3>Grey market premium</h3>
+        <h3>Grey market premium</h3>
     <div class="verdict">${verdict}${others?`<div class="note">All sources: ${others} (per ${per(i)})</div>`:""}</div>
     ${subs}`;
 }
@@ -138,6 +149,23 @@ function render(){
 }
 try{const s=localStorage.getItem("gmpsrc");if(s&&SRC[s])src=s}catch(e){}
 try{const u=localStorage.getItem("gmpunit");if(u==="lot"||u==="share")unit=u}catch(e){}
+let deferred=null;
+const standalone=matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
+function showInstall(){
+  if(standalone) return;
+  try{if(localStorage.getItem("instdis")==="1") return}catch(e){}
+  const box=document.getElementById("inst"), btn=document.getElementById("instbtn"), t=document.getElementById("insttxt");
+  if(deferred){t.textContent="Install IPO Tracker on your phone";btn.hidden=false}
+  else if(/iphone|ipad|ipod/i.test(navigator.userAgent)){t.textContent="To install: tap Share, then Add to Home Screen";btn.hidden=true}
+  else return;
+  box.hidden=false;
+}
+window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferred=e;showInstall()});
+window.addEventListener("appinstalled",()=>{deferred=null;document.getElementById("inst").hidden=true});
+document.getElementById("instbtn").onclick=async()=>{if(!deferred)return;deferred.prompt();await deferred.userChoice;deferred=null;document.getElementById("inst").hidden=true};
+document.getElementById("instx").onclick=()=>{document.getElementById("inst").hidden=true;try{localStorage.setItem("instdis","1")}catch(e){}};
+showInstall();
+if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(()=>{});
 render();
 fetch("ipos.json",{cache:"no-store"}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{DATA=d;render()}).catch(()=>{});
 </script>
