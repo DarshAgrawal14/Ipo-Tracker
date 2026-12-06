@@ -66,13 +66,17 @@ let DATA = {
   ]
 };
 const COL={qib:"var(--qib)",nii:"var(--nii)",rii:"var(--rii)"};
-const fmt=d=>new Date(d).toLocaleDateString("en-IN",{day:"numeric",month:"short"});
-let tab="all";
-function band(i){const [a,b]=i.band;return !b?"Price TBA":(a&&a!==b?`₹${a}–${b}`:`₹${b}`)}
+const fmt=d=>d?new Date(d).toLocaleDateString("en-IN",{day:"numeric",month:"short"}):"TBA";
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const openSet=new Set();
+const idOf=i=>i.slug||i.name;
+let tab="open";
+function band(i){const [a,b]=i.band||[];return !b?"Price TBA":(a&&a!==b?`₹${a}–${b}`:`₹${b}`)}
 function badge(s){return `<span class="badge b-${s}">${s[0].toUpperCase()+s.slice(1)}</span>`}
-let src="auto", unit="lot";
+let src="ipowatch", unit="lot";
 const inr=m=>(m>=0?"+":"-")+"₹"+Math.abs(m).toLocaleString("en-IN",{maximumFractionDigits:2});
-const money=(i,v)=>inr(unit==="lot"&&i.lot?v*i.lot:v);
+const per=i=>unit==="lot"&&i.lot?"lot":"share";
+const money=(i,v)=>inr(per(i)==="lot"?v*i.lot:v);
 const SRC={auto:"Auto (first available)",ipowatch:"IPOWatch",investorgain:"Investorgain"};
 function getGmp(i){
   const g=i.gmp||{}, ok=k=>typeof g[k]==="number";
@@ -84,7 +88,7 @@ function gmpHtml(i){
   const v=getGmp(i);
   if(v===null) return `<div class="meta">GMP n/a</div>`;
   const c=v>=0?"pos":"neg", pct=i.band[1]?v/i.band[1]*100:0;
-  return `<div class="gmp ${c}">${money(i,v)}</div><div class="meta ${c}">${pct.toFixed(1)}% · per ${unit}</div>`;
+  return `<div class="gmp ${c}">${money(i,v)}</div><div class="meta ${c}">${i.band[1]?pct.toFixed(1)+"% · ":""}per ${per(i)}</div>`;
 }
 function bars(s){
   const ks=["qib","nii","rii"].filter(k=>typeof s[k]==="number");
@@ -96,19 +100,23 @@ function bars(s){
    +`<div class="note">Vertical line = 1x (fully subscribed). Overall: <b>${(s.total||0).toFixed(2)}x</b>${typeof s.snii==="number"&&typeof s.bnii==="number"?` · NII split: small ${s.snii.toFixed(2)}x, big ${s.bnii.toFixed(2)}x`:""}</div>`;
 }
 function detail(i){
-  const price=i.band[1], v=getGmp(i), listEst=price+(v||0);
-  const others=Object.entries(i.gmp||{}).filter(([k,x])=>typeof x==="number").map(([k,x])=>`${SRC[k]||k} ${money(i,x)}`).join(" · ")+` (per ${unit})`;
+  const price=(i.band&&i.band[1])||0, lot=i.lot||0, known=price>0&&lot>0;
+  const v=getGmp(i), listEst=price+(v||0), app=known?Math.round(lot*price):null;
+  const others=Object.entries(i.gmp||{}).filter(([k,x])=>typeof x==="number").map(([k,x])=>`${SRC[k]||k} ${money(i,x)}`).join(" · ");
   const subs=i.subs?`<h3>Subscription</h3>${bars(i.subs)}`:`<h3>Subscription</h3><div class="note">${i.status==="upcoming"?`Bidding opens ${fmt(i.open)}.`:"No subscription data yet."}</div>`;
-  const app=Math.round(i.lot*price);
+  let verdict;
+  if(v===null) verdict="No GMP from this source yet.";
+  else if(!price) verdict=`GMP <b class="${v>=0?"pos":"neg"}">${money(i,v)}</b> per ${per(i)} (price band not announced yet)`;
+  else verdict=`GMP <b class="${v>=0?"pos":"neg"}">${money(i,v)}</b> per ${per(i)} → est. listing ₹${listEst} (${(v/price*100).toFixed(1)}% vs upper band)`+(known?`<div class="note">1 lot: ${lot} shares, ₹${app.toLocaleString("en-IN")} invested → est. ${inr(v*lot)} at ₹${v}/share</div>`:"");
   return `<div class="grid">
     <div class="stat"><small>Price band</small><b>${band(i)}</b></div>
-    <div class="stat"><small>Lot size</small><b>${i.lot} shares</b></div>
-    <div class="stat"><small>Min. investment</small><b>₹${app.toLocaleString("en-IN")}</b></div>
-    <div class="stat"><small>Issue size</small><b>₹${i.size} Cr</b></div>
+    <div class="stat"><small>Lot size</small><b>${lot?lot+" shares":"TBA"}</b></div>
+    <div class="stat"><small>Min. investment</small><b>${app?"₹"+app.toLocaleString("en-IN"):"TBA"}</b></div>
+    <div class="stat"><small>Issue size</small><b>${i.size?"₹"+i.size+" Cr":"TBA"}</b></div>
     <div class="stat"><small>Open – Close</small><b>${fmt(i.open)} – ${fmt(i.close)}</b></div>
     <div class="stat"><small>Listing date</small><b>${fmt(i.listing)}</b></div></div>
     <h3>Grey market premium</h3>
-    <div class="verdict">${v===null?"No GMP from this source yet.":`GMP <b class="${v>=0?"pos":"neg"}">${money(i,v)}</b> per ${unit} → est. listing ₹${listEst} (${(price?v/price*100:0).toFixed(1)}% vs upper band)<div class="note">1 lot: ${i.lot} shares, ₹${app.toLocaleString("en-IN")} invested → est. ${inr(v*i.lot)} at ₹${v}/share</div>`}<div class="note">${others}</div></div>
+    <div class="verdict">${verdict}${others?`<div class="note">All sources: ${others} (per ${per(i)})</div>`:""}</div>
     ${subs}`;
 }
 function render(){
@@ -122,11 +130,11 @@ function render(){
   document.getElementById("tabs").innerHTML=tabs.map(([k,l])=>`<button class="tab ${tab===k?"on":""}" data-k="${k}">${l}</button>`).join("");
   document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{tab=b.dataset.k;render()});
   const list=DATA.ipos.filter(i=>tab==="all"||i.status===tab);
-  document.getElementById("list").innerHTML=list.map((i,n)=>`<div class="card" id="c${n}">
-    <div class="head" data-n="${n}"><div><div class="name">${i.name}</div><div class="meta">${fmt(i.open)} – ${fmt(i.close)} · ${band(i)}</div></div>
+  document.getElementById("list").innerHTML=list.map(i=>`<div class="card ${openSet.has(idOf(i))?"open":""}">
+    <div class="head" data-id="${esc(idOf(i))}"><div><div class="name">${esc(i.name)}</div><div class="meta">${fmt(i.open)} – ${fmt(i.close)} · ${band(i)}</div></div>
     <div class="right">${badge(i.status)}<div style="margin-top:6px">${gmpHtml(i)}</div></div></div>
     <div class="body">${detail(i)}</div></div>`).join("")||'<div class="note">No IPOs here.</div>';
-  document.querySelectorAll(".head").forEach(h=>h.onclick=()=>h.parentElement.classList.toggle("open"));
+  document.querySelectorAll(".head").forEach(hd=>hd.onclick=()=>{const id=hd.dataset.id;openSet.has(id)?openSet.delete(id):openSet.add(id);hd.parentElement.classList.toggle("open")});
 }
 try{const s=localStorage.getItem("gmpsrc");if(s&&SRC[s])src=s}catch(e){}
 try{const u=localStorage.getItem("gmpunit");if(u==="lot"||u==="share")unit=u}catch(e){}

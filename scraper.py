@@ -17,7 +17,8 @@ from bs4 import BeautifulSoup
 
 OUT = Path("docs/ipos.json")
 DEBUG = "--debug" in sys.argv
-TODAY = dt.date.today()
+IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
+TODAY = dt.datetime.now(IST).date()   # GitHub runners are UTC; statuses must follow IST
 GMP_SOURCES = ["investorgain", "ipowatch"]      # remove one to turn it off
 SUBS_SOURCES = ["investorgain", "ipowatch"]     # category split (QIB/NII/RII), best effort
 
@@ -41,9 +42,15 @@ STOP = {"ipo", "ltd", "limited", "pvt", "private", "india", "co", "company", "th
 
 def get(url):
     time.sleep(1.5)  # be polite
-    r = SESSION.get(url, timeout=30)
-    r.raise_for_status()
-    return r.text
+    for n in range(3):
+        try:
+            r = SESSION.get(url, timeout=30)
+            r.raise_for_status()
+            return r.text
+        except Exception:
+            if n == 2:
+                raise
+            time.sleep(3 * (n + 1))
 
 def tables(html):
     dfs = pd.read_html(StringIO(html))
@@ -87,6 +94,14 @@ def key(s):
     s = re.sub(r"\(.*?\)", " ", str(s))
     s = re.sub(r"[^a-z0-9]+", " ", s.lower())
     return "".join(w for w in s.split() if w not in STOP)
+
+def signed_rupee(text):
+    """First rupee amount with its sign: '₹-5', '-₹5', '−₹5' -> -5.0; '₹229' -> 229.0"""
+    m = re.search(r"([-\u2212\u2013])?\s*" + RS + r"\s*([-\u2212\u2013])?\s*(\d[\d,]*\.?\d*)", str(text))
+    if not m:
+        return None
+    v = float(m.group(3).replace(",", ""))
+    return -v if (m.group(1) or m.group(2)) else v
 
 def num(x):
     if x is None:
@@ -133,22 +148,22 @@ def parse_investorgain(html):
                 continue
             name = a.get_text(" ", strip=True)
             rest = re.sub(r"\s+", " ", td[0].get_text(" ", strip=True).replace(name, "", 1)).upper()
-            if "SME" in rest:
+            if re.search(r"\bSME\b", rest):
                 continue                                   # mainboard only
             m = re.search(r"/gmp/([^/]+)/(\d+)", a.get("href", ""))
             slug = m.group(1) if m else re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-") + "-ipo"
             o, c, ls = (dm(td[k].get_text(" ", strip=True)) for k in (7, 8, 10))
             if not (o and c):
                 continue
-            g = re.search(RS + r"\s*(-?\d+(?:\.\d+)?)", td[1].get_text("", strip=True))
+            g = signed_rupee(td[1].get_text("", strip=True))
             s = re.search(r"([\d.]+)\s*x", td[3].get_text("", strip=True))
             price = num(td[4].get_text(strip=True)) or 0
             out.append(dict(
-                name=name, slug=slug, open=str(o), close=str(c), listing=str(ls or c),
+                name=name, slug=slug, open=str(o), close=str(c), listing=str(ls) if ls else None,
                 band=[price, price], lot=int(num(td[6].get_text(strip=True)) or 0),
                 size=num(td[5].get_text(strip=True)) or 0,
                 status="upcoming" if TODAY < o else "open" if TODAY <= c else "closed",
-                gmp={"investorgain": float(g.group(1))} if g else {},
+                gmp={"investorgain": g} if g is not None else {},
                 subs={"total": float(s.group(1))} if s else None))
         except Exception as e:                            # one bad row must not kill the run
             if DEBUG:
@@ -162,8 +177,8 @@ def label_map(label):
     if "total" in l: return "total"
     if "qib" in l or "qualified" in l: return "qib"
     if "employee" in l: return "emp"
-    if "bnii" in l or "b-nii" in l or "b hni" in l: return "bnii"
-    if "snii" in l or "s-nii" in l or "s hni" in l: return "snii"
+    if "bnii" in l or "b-nii" in l or "b hni" in l or "bhni" in l: return "bnii"
+    if "snii" in l or "s-nii" in l or "s hni" in l or "shni" in l: return "snii"
     if "nii" in l or "hni" in l or "non-inst" in l or "non inst" in l: return "nii"
     if "retail" in l or "rii" in l: return "rii"
     return None
@@ -176,7 +191,7 @@ def match_row(name, rows):
     if k in rows:
         return rows[k]
     cands = [(abs(len(kk) - len(k)), v) for kk, v in rows.items()
-             if kk.startswith(k) or k.startswith(kk)]
+             if min(len(k), len(kk)) >= 6 and (kk.startswith(k) or k.startswith(kk))]
     if not cands:
         return None
     cands.sort(key=lambda t: t[0])
@@ -348,13 +363,13 @@ def ipowatch_index():
             if len(txt) > 1500:               # grabbed the whole grid, not one card
                 continue
             bm = re.search(r"Price Band\s*" + RS + r"?\s*([\d,.]+)\s*(?:-\s*" + RS + r"?\s*([\d,.]+))?", txt)
-            gm = re.search(r"GMP\s*" + RS + r"?\s*([\d,.]+)", txt)
+            gm = re.search(r"GMP\s*([-\u2212\u2013]?)\s*" + RS + r"?\s*([-\u2212\u2013]?)\s*(\d[\d,.]*)", txt)
             band = None
             if bm:
                 lo = float(bm.group(1).replace(",", ""))
                 hi = float(bm.group(2).replace(",", "")) if bm.group(2) else lo
                 band = [min(lo, hi), max(lo, hi)]
-            put(slug, None, num(gm.group(1)) if gm else None, band)
+            put(slug, None, ((-1 if (gm.group(1) or gm.group(2)) else 1) * num(gm.group(3))) if gm else None, band)
     return out
 
 def match_index(name, index):
@@ -370,7 +385,7 @@ def match_index(name, index):
     cands = []
     for r in index.values():
         for kk in r["keys"]:
-            if kk.startswith(k) or k.startswith(kk):
+            if min(len(k), len(kk)) >= 6 and (kk.startswith(k) or k.startswith(kk)):
                 cands.append((abs(len(kk) - len(k)), r))
                 break
     if not cands:
@@ -489,7 +504,7 @@ def main():
     order = {"open": 0, "upcoming": 1, "closed": 2}
     ipos.sort(key=lambda i: (order[i["status"]], i["open"]))
     OUT.parent.mkdir(parents=True, exist_ok=True)
-    stamp = dt.datetime.now(dt.timezone(dt.timedelta(hours=5, minutes=30))).strftime("%d %b %Y, %I:%M %p IST")
+    stamp = dt.datetime.now(IST).strftime("%d %b %Y, %I:%M %p IST")
     OUT.write_text(json.dumps({"updated": stamp, "ipos": ipos}, indent=1, ensure_ascii=False), encoding="utf-8")
     print("wrote", OUT, len(ipos), "IPOs")
 
