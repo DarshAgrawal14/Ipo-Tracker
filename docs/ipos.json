@@ -1,5 +1,5 @@
 {
- "updated": "06 Dec 2026, 11:41 AM IST",
+ "updated": "06 Dec 2026, 09:23 PM IST",
  "ipos": [
   {
    "name": "Encube Ethicals",
@@ -15,7 +15,7 @@
    "size": 2830.79,
    "status": "open",
    "gmp": {
-    "investorgain": 229.0,
+    "investorgain": 220.0,
     "ipowatch": 225.0
    },
    "subs": {
@@ -24,7 +24,8 @@
     "nii": 5.68,
     "rii": 1.42,
     "snii": 5.86,
-    "bnii": 5.59
+    "bnii": 5.59,
+    "emp": 1.49
    }
   },
   {
@@ -38,7 +39,7 @@
     175.0
    ],
    "lot": 85,
-   "size": 662.65,
+   "size": 200.0,
    "status": "open",
    "gmp": {
     "investorgain": 2.5,
@@ -64,7 +65,7 @@
     473.0
    ],
    "lot": 31,
-   "size": 1112.6,
+   "size": 600.0,
    "status": "open",
    "gmp": {
     "investorgain": 14.0,
@@ -86,14 +87,15 @@
    "close": "2026-12-08",
    "listing": "2026-12-11",
    "band": [
-    642.0,
+    611.0,
     642.0
    ],
    "lot": 23,
-   "size": 549.79,
+   "size": 550.0,
    "status": "open",
    "gmp": {
-    "investorgain": 32.0
+    "investorgain": 32.0,
+    "ipowatch": 31.5
    },
    "subs": {
     "total": 0.15,
@@ -101,7 +103,8 @@
     "nii": 0.11,
     "rii": 0.62,
     "snii": 0.15,
-    "bnii": 0.09
+    "bnii": 0.09,
+    "emp": 0.97
    }
   },
   {
@@ -173,7 +176,7 @@
    "size": 1494.05,
    "status": "upcoming",
    "gmp": {
-    "investorgain": 3.0,
+    "investorgain": 2.5,
     "ipowatch": 4.0
    },
    "subs": null
@@ -192,7 +195,7 @@
    "size": 1183.57,
    "status": "upcoming",
    "gmp": {
-    "investorgain": 7.0,
+    "investorgain": 5.0,
     "ipowatch": 0.0
    },
    "subs": null
@@ -204,11 +207,11 @@
    "close": "2026-12-14",
    "listing": "2026-12-17",
    "band": [
-    0,
-    0
+    null,
+    null
    ],
-   "lot": 0,
-   "size": 0,
+   "lot": null,
+   "size": null,
    "status": "upcoming",
    "gmp": {},
    "subs": null
@@ -220,10 +223,10 @@
    "close": "2026-12-14",
    "listing": "2026-12-17",
    "band": [
-    0,
-    0
+    null,
+    null
    ],
-   "lot": 0,
+   "lot": null,
    "size": 967.0,
    "status": "upcoming",
    "gmp": {
@@ -267,10 +270,10 @@
     172.0
    ],
    "lot": 87,
-   "size": 125.16,
+   "size": 99.1,
    "status": "closed",
    "gmp": {
-    "investorgain": 17.0,
+    "investorgain": 12.0,
     "ipowatch": 22.0
    },
    "subs": {
@@ -293,7 +296,7 @@
     111.0
    ],
    "lot": 135,
-   "size": 799.88,
+   "size": 499.88,
    "status": "closed",
    "gmp": {
     "investorgain": 1.0,
@@ -305,7 +308,8 @@
     "nii": 0.33,
     "rii": 0.3,
     "snii": 0.31,
-    "bnii": 0.34
+    "bnii": 0.34,
+    "emp": 1.88
    }
   },
   {
