@@ -47,7 +47,7 @@ h3{font-size:14px;margin:14px 0 8px}
   <h1>Mainboard IPOs</h1>
   <div class="sub" id="upd"></div>
   <div class="tabs" id="tabs"></div>
-  <div class="sub">GMP source: <select id="src"></select></div>
+  <div class="sub">GMP source: <select id="src"></select> &nbsp; Show: <select id="unit"><option value="lot">Per lot</option><option value="share">Per share</option></select></div>
   <div id="list"></div>
   <p class="foot">GMP is an unofficial grey-market estimate and not a guarantee of listing price. Subscription data is for information only. Not investment advice.</p>
 </div>
@@ -70,7 +70,9 @@ const fmt=d=>new Date(d).toLocaleDateString("en-IN",{day:"numeric",month:"short"
 let tab="all";
 function band(i){const [a,b]=i.band;return !b?"Price TBA":(a&&a!==b?`₹${a}–${b}`:`₹${b}`)}
 function badge(s){return `<span class="badge b-${s}">${s[0].toUpperCase()+s.slice(1)}</span>`}
-let src="auto";
+let src="auto", unit="lot";
+const inr=m=>(m>=0?"+":"-")+"₹"+Math.abs(m).toLocaleString("en-IN",{maximumFractionDigits:2});
+const money=(i,v)=>inr(unit==="lot"&&i.lot?v*i.lot:v);
 const SRC={auto:"Auto (first available)",ipowatch:"IPOWatch",investorgain:"Investorgain"};
 function getGmp(i){
   const g=i.gmp||{}, ok=k=>typeof g[k]==="number";
@@ -82,7 +84,7 @@ function gmpHtml(i){
   const v=getGmp(i);
   if(v===null) return `<div class="meta">GMP n/a</div>`;
   const c=v>=0?"pos":"neg", pct=i.band[1]?v/i.band[1]*100:0;
-  return `<div class="gmp ${c}">${v>=0?"+":""}₹${v}</div><div class="meta ${c}">${pct.toFixed(1)}%</div>`;
+  return `<div class="gmp ${c}">${money(i,v)}</div><div class="meta ${c}">${pct.toFixed(1)}% · per ${unit}</div>`;
 }
 function bars(s){
   const ks=["qib","nii","rii"].filter(k=>typeof s[k]==="number");
@@ -95,7 +97,7 @@ function bars(s){
 }
 function detail(i){
   const price=i.band[1], v=getGmp(i), listEst=price+(v||0);
-  const others=Object.entries(i.gmp||{}).filter(([k,x])=>typeof x==="number").map(([k,x])=>`${SRC[k]||k} ₹${x}`).join(" · ");
+  const others=Object.entries(i.gmp||{}).filter(([k,x])=>typeof x==="number").map(([k,x])=>`${SRC[k]||k} ${money(i,x)}`).join(" · ")+` (per ${unit})`;
   const subs=i.subs?`<h3>Subscription</h3>${bars(i.subs)}`:`<h3>Subscription</h3><div class="note">${i.status==="upcoming"?`Bidding opens ${fmt(i.open)}.`:"No subscription data yet."}</div>`;
   const app=Math.round(i.lot*price);
   return `<div class="grid">
@@ -106,7 +108,7 @@ function detail(i){
     <div class="stat"><small>Open – Close</small><b>${fmt(i.open)} – ${fmt(i.close)}</b></div>
     <div class="stat"><small>Listing date</small><b>${fmt(i.listing)}</b></div></div>
     <h3>Grey market premium</h3>
-    <div class="verdict">${v===null?"No GMP from this source yet.":`GMP <b class="${v>=0?"pos":"neg"}">₹${v}</b> → estimated listing ₹${listEst} (${(price?v/price*100:0).toFixed(1)}% vs upper band)`}<div class="note">${others}</div></div>
+    <div class="verdict">${v===null?"No GMP from this source yet.":`GMP <b class="${v>=0?"pos":"neg"}">${money(i,v)}</b> per ${unit} → est. listing ₹${listEst} (${(price?v/price*100:0).toFixed(1)}% vs upper band)<div class="note">1 lot: ${i.lot} shares, ₹${app.toLocaleString("en-IN")} invested → est. ${inr(v*i.lot)} at ₹${v}/share</div>`}<div class="note">${others}</div></div>
     ${subs}`;
 }
 function render(){
@@ -114,6 +116,8 @@ function render(){
   const sel=document.getElementById("src");
   sel.innerHTML=Object.entries(SRC).map(([k,l])=>`<option value="${k}" ${k===src?"selected":""}>${l}</option>`).join("");
   sel.onchange=()=>{src=sel.value;try{localStorage.setItem("gmpsrc",src)}catch(e){}render()};
+  const us=document.getElementById("unit"); us.value=unit;
+  us.onchange=()=>{unit=us.value;try{localStorage.setItem("gmpunit",unit)}catch(e){}render()};
   const tabs=[["all","All"],["open","Open"],["upcoming","Upcoming"],["closed","Recently closed"]];
   document.getElementById("tabs").innerHTML=tabs.map(([k,l])=>`<button class="tab ${tab===k?"on":""}" data-k="${k}">${l}</button>`).join("");
   document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{tab=b.dataset.k;render()});
@@ -125,6 +129,7 @@ function render(){
   document.querySelectorAll(".head").forEach(h=>h.onclick=()=>h.parentElement.classList.toggle("open"));
 }
 try{const s=localStorage.getItem("gmpsrc");if(s&&SRC[s])src=s}catch(e){}
+try{const u=localStorage.getItem("gmpunit");if(u==="lot"||u==="share")unit=u}catch(e){}
 render();
 fetch("ipos.json",{cache:"no-store"}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{DATA=d;render()}).catch(()=>{});
 </script>
