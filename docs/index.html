@@ -6,40 +6,52 @@
 <title>IPO Tracker</title>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#2563eb">
-<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-touch-icon" href="icon-192.png">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="IPO Tracker">
 <style>
-:root{--bg:#f6f7f9;--card:#fff;--text:#14181f;--mut:#667085;--line:#e4e7ec;--acc:#2563eb;--good:#15803d;--bad:#b91c1c;--qib:#7c3aed;--nii:#d97706;--rii:#0891b2;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1218;--card:#181c25;--text:#eef0f4;--mut:#98a2b3;--line:#2a303c;--acc:#6b9bff;--good:#4ade80;--bad:#f87171}}
+:root{--bg:#f6f7f9;--card:#fff;--text:#14181f;--mut:#667085;--line:#e4e7ec;--acc:#2563eb;--good:#15803d;--bad:#b91c1c;--qib:#7c3aed;--nii:#d97706;--rii:#0891b2;--chip:#eef2ff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1218;--card:#181c25;--text:#eef0f4;--mut:#98a2b3;--line:#2a303c;--acc:#6b9bff;--good:#4ade80;--bad:#f87171;--chip:#212a3f}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
-.wrap{max-width:720px;margin:0 auto;padding:16px}
-h1{font-size:22px;margin:4px 0}
-.sub{color:var(--mut);font-size:13px;margin-bottom:14px}
-.tabs{display:flex;gap:8px;margin-bottom:14px;overflow-x:auto}
-.tab{border:1px solid var(--line);background:var(--card);color:var(--text);padding:7px 14px;border-radius:99px;cursor:pointer;font-size:14px}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%;overflow-wrap:break-word}
+.wrap{max-width:860px;margin:0 auto;padding:14px 13px 32px}
+h1{font-size:clamp(20px,5.4vw,25px);margin:2px 0 2px;letter-spacing:-.01em}
+.sub{color:var(--mut);font-size:13px;margin-bottom:12px}
+h3{font-size:12px;margin:16px 0 8px;text-transform:uppercase;letter-spacing:.05em;color:var(--mut)}
+.tabs{display:flex;gap:8px;margin-bottom:12px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{border:1px solid var(--line);background:var(--card);color:var(--text);padding:9px 15px;border-radius:99px;cursor:pointer;font-size:14px;white-space:nowrap;min-height:40px}
 .tab.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+.controls{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin-bottom:14px;font-size:13px}
+.controls label{color:var(--mut)}
+select{font:inherit;font-size:13px;padding:8px 10px;border-radius:9px;border:1px solid var(--line);background:var(--bg);color:var(--text);min-height:38px;max-width:100%}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden}
-.head{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px;cursor:pointer}
-.name{font-weight:600}
+.head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:14px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.head>div:first-child{flex:1 1 auto;min-width:0}
+.name{font-weight:600;overflow-wrap:anywhere}
 .meta{color:var(--mut);font-size:13px;margin-top:2px}
 .badge{font-size:12px;padding:3px 9px;border-radius:99px;font-weight:600;white-space:nowrap}
 .b-open{background:#dcfce7;color:#166534}.b-upcoming{background:#dbeafe;color:#1e40af}.b-closed{background:#f1f5f9;color:#475569}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .b-open{background:#14391f;color:#86efac}:root:not([data-theme="light"]) .b-upcoming{background:#1b2a4d;color:#93b4ff}:root:not([data-theme="light"]) .b-closed{background:#252b36;color:#aab2c0}}
-.right{text-align:right}
-.gmp{font-weight:700}
+.right{flex:0 0 auto;text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.gmp{font-weight:700;font-size:16px}
 .pos{color:var(--good)}.neg{color:var(--bad)}
 .body{display:none;border-top:1px solid var(--line);padding:14px}
 .card.open .body{display:block}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:14px}
-.stat{background:var(--bg);border-radius:10px;padding:10px}
-.stat small{color:var(--mut);display:block;font-size:12px}
-.stat b{font-size:16px}
-h3{font-size:14px;margin:14px 0 8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(132px,1fr));gap:8px;margin-bottom:6px}
+.stat{background:var(--bg);border-radius:10px;padding:9px 10px;min-width:0}
+.stat small{color:var(--mut);display:block;font-size:11.5px;line-height:1.35}
+.stat b{font-size:15px;display:block;overflow-wrap:anywhere}
+.gmpgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px}
+.srcrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(122px,1fr));gap:8px;margin-bottom:10px}
+.srccard{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 10px;min-width:0}
+.srccard.on{border-color:var(--acc);background:var(--chip)}
+.srccard span{display:block;font-size:11.5px;color:var(--mut)}
+.srccard b{font-size:15px;display:block}
+.srccard em{font-style:normal;font-size:11px;color:var(--acc)}
 .row{margin-bottom:10px}
-.row .lbl{display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px}
+.row .lbl{display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px;gap:8px}
 .bar{height:10px;background:var(--bg);border-radius:99px;overflow:hidden;position:relative}
 .fill{height:100%;border-radius:99px}
 .one{position:absolute;top:-2px;bottom:-2px;width:2px;background:var(--text);opacity:.5}
@@ -49,7 +61,14 @@ h3{font-size:14px;margin:14px 0 8px}
 .inst button{border:0;background:var(--acc);color:#fff;font-weight:600;padding:8px 14px;border-radius:99px;cursor:pointer;font-size:13px}
 .inst .x{background:none;color:var(--mut);padding:4px 8px;font-size:16px}
 [hidden]{display:none!important}
-.foot{color:var(--mut);font-size:12px;margin:18px 0}
+@media (min-width:760px){
+  #list{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:start}
+  .card{margin-bottom:0}
+  .wrap{padding:20px 16px 36px}
+}
+@media (prefers-reduced-motion:no-preference){
+  .card{transition:border-color .15s ease}
+}
 </style>
 </head>
 <body>
@@ -58,9 +77,11 @@ h3{font-size:14px;margin:14px 0 8px}
   <div class="sub" id="upd"></div>
   <div class="inst" id="inst" hidden><span id="insttxt"></span><span><button id="instbtn" hidden>Install</button><button class="x" id="instx" aria-label="Dismiss">✕</button></span></div>
   <div class="tabs" id="tabs"></div>
-  <div class="sub">GMP source: <select id="src"></select> &nbsp; Show: <select id="unit"><option value="lot">Per lot</option><option value="share">Per share</option></select></div>
+  <div class="controls">
+    <span><label for="src">GMP source</label> <select id="src"></select></span>
+    <span><label for="unit">Show</label> <select id="unit"><option value="lot">Per lot</option><option value="share">Per share</option></select></span>
+  </div>
   <div id="list"></div>
-  <p class="foot">GMP is an unofficial grey-market estimate and not a guarantee of listing price. Subscription data is for information only. Not investment advice.</p>
 </div>
 <script>
 // SAMPLE DATA: the scraper will replace this with real data (same shape).
@@ -71,7 +92,7 @@ let DATA = {
      subs:{qib:12.4,nii:8.9,rii:3.1,emp:1.2,total:6.8}},
     {name:"Beta Foods Ltd",status:"open",open:"2026-12-05",close:"2026-12-09",listing:"2026-12-13",band:[140,148],lot:101,size:640,gmp:{ipowatch:-4,investorgain:-2},
      subs:{qib:0.6,nii:0.9,rii:1.4,emp:0.8,total:0.9}},
-    {name:"Gamma Tech Ltd",status:"upcoming",open:"2026-12-11",close:"2026-12-15",listing:"2026-12-18",band:[500,525],lot:28,size:2100,gmp:{ipowatch:90},subs:null},
+    {name:"Gamma Tech Ltd",status:"upcoming",open:"2026-12-11",close:"2026-12-15",listing:"2026-12-18",band:[null,null],lot:null,size:null,gmp:{ipowatch:90},subs:null},
     {name:"Delta Pharma Ltd",status:"closed",open:"2026-11-26",close:"2026-11-28",listing:"2026-12-03",band:[200,210],lot:70,size:900,gmp:{ipowatch:15,investorgain:null},
      subs:{qib:41.2,nii:22.5,rii:6.3,emp:3.0,total:21.7}}
   ]
@@ -82,24 +103,33 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 const openSet=new Set();
 const idOf=i=>i.slug||i.name;
 let tab="open";
-function band(i){const [a,b]=i.band||[];return !b?"Price TBA":(a&&a!==b?`₹${a}–${b}`:`₹${b}`)}
+function band(i){const b=i.band||[],lo=b[0],hi=b[1];return !hi?"Price TBA":(lo&&lo!==hi?`₹${lo}–${hi}`:`₹${hi}`)}
 function badge(s){return `<span class="badge b-${s}">${s[0].toUpperCase()+s.slice(1)}</span>`}
 let src="ipowatch", unit="lot";
 const inr=m=>(m>=0?"+":"-")+"₹"+Math.abs(m).toLocaleString("en-IN",{maximumFractionDigits:2});
 const per=i=>unit==="lot"&&i.lot?"lot":"share";
 const money=(i,v)=>inr(per(i)==="lot"?v*i.lot:v);
 const SRC={auto:"Auto (first available)",ipowatch:"IPOWatch",investorgain:"Investorgain"};
-function getGmp(i){
+const SRC_ORDER=["ipowatch","investorgain"];
+function gmpSrc(i){
   const g=i.gmp||{}, ok=k=>typeof g[k]==="number";
-  if(src!=="auto") return ok(src)?g[src]:null;
-  const k=["ipowatch","investorgain"].find(ok);
-  return k?g[k]:null;
+  if(src!=="auto") return ok(src)?src:null;
+  return SRC_ORDER.find(ok)||null;
 }
+function getGmp(i){const k=gmpSrc(i);return k?i.gmp[k]:null;}
 function gmpHtml(i){
   const v=getGmp(i);
   if(v===null) return `<div class="meta">GMP n/a</div>`;
-  const c=v>=0?"pos":"neg", pct=i.band[1]?v/i.band[1]*100:0;
-  return `<div class="gmp ${c}">${money(i,v)}</div><div class="meta ${c}">${i.band[1]?pct.toFixed(1)+"% · ":""}per ${per(i)}</div>`;
+  const hi=(i.band&&i.band[1])||0, c=v>=0?"pos":"neg", pct=hi?v/hi*100:0;
+  return `<div class="gmp ${c}">${money(i,v)}</div><div class="meta ${c}">${hi?pct.toFixed(1)+"% · ":""}per ${per(i)}</div>`;
+}
+function srcRow(i){
+  const g=i.gmp||{}, active=gmpSrc(i);
+  const cards=SRC_ORDER.filter(k=>typeof g[k]==="number").map(k=>{
+    const v=g[k], on=k===active;
+    return `<div class="srccard ${on?"on":""}"><span>${SRC[k]}</span><b class="${v>=0?"pos":"neg"}">${inr(v)}<span style="display:inline;font-size:11px"> /share</span></b>${on?"<em>showing</em>":""}</div>`;
+  });
+  return cards.length?cards.join(""):`<div class="note">No GMP available from any source yet.</div>`;
 }
 function bars(s){
   const ks=["qib","nii","rii"].filter(k=>typeof s[k]==="number");
@@ -111,23 +141,37 @@ function bars(s){
    +`<div class="note">Vertical line = 1x (fully subscribed). Overall: <b>${(s.total||0).toFixed(2)}x</b>${typeof s.snii==="number"&&typeof s.bnii==="number"?` · NII split: small ${s.snii.toFixed(2)}x, big ${s.bnii.toFixed(2)}x`:""}</div>`;
 }
 function detail(i){
-  const price=(i.band&&i.band[1])||0, lot=i.lot||0, known=price>0&&lot>0;
-  const v=getGmp(i), listEst=price+(v||0), app=known?Math.round(lot*price):null;
-  const others=Object.entries(i.gmp||{}).filter(([k,x])=>typeof x==="number").map(([k,x])=>`${SRC[k]||k} ${money(i,x)}`).join(" · ");
-  const subs=i.subs?`<h3>Subscription</h3>${bars(i.subs)}`:`<h3>Subscription</h3><div class="note">${i.status==="upcoming"?`Bidding opens ${fmt(i.open)}.`:"No subscription data yet."}</div>`;
-  let verdict;
-  if(v===null) verdict="No GMP from this source yet.";
-  else if(!price) verdict=`GMP <b class="${v>=0?"pos":"neg"}">${money(i,v)}</b> per ${per(i)} (price band not announced yet)`;
-  else verdict=`GMP <b class="${v>=0?"pos":"neg"}">${money(i,v)}</b> per ${per(i)} → est. listing ₹${listEst} (${(v/price*100).toFixed(1)}% vs upper band)`+(known?`<div class="note">1 lot: ${lot} shares, ₹${app.toLocaleString("en-IN")} invested → est. ${inr(v*lot)} at ₹${v}/share</div>`:"");
+  const b=i.band||[], lo=b[0]||0, hi=b[1]||0, lot=i.lot||0;
+  const v=getGmp(i), key=gmpSrc(i), c=v===null?"":v>=0?"pos":"neg";
+  const lotPl=(v!==null&&lot)?v*lot:null;
+  const pct=(v!==null&&hi)?v/hi*100:null;
+  const est=(v!==null&&hi)?[lo+v,hi+v]:null;
+  const cost=(lot&&hi)?Math.round(lot*hi):null;
+  const estVal=(cost!==null&&lotPl!==null)?cost+lotPl:null;
+  const tiles=[
+    ["GMP per share", v===null?"n/a":`<span class="${c}">${inr(v)}</span>`],
+    [`P/L per lot${lot?` (${lot} sh)`:""}`, lotPl===null?"TBA":`<span class="${c}">${inr(lotPl)}</span>`],
+    ["Return on cost", pct===null?"TBA":`<span class="${c}">${pct>=0?"+":""}${pct.toFixed(2)}%</span>`],
+    ["Est. listing price", est?`₹${est[0].toLocaleString("en-IN")} – ₹${est[1].toLocaleString("en-IN")}`:"TBA"]
+  ].map(([l,val])=>`<div class="stat"><small>${l}</small><b>${val}</b></div>`).join("");
+  let note;
+  if(v===null) note="No grey market premium published for this IPO yet.";
+  else if(!hi) note=`GMP <b class="${c}">${inr(v)}</b> per share — price band not announced yet.`;
+  else if(cost!==null) note=`1 lot = ${lot} shares. At the ₹${hi} upper band you invest ₹${cost.toLocaleString("en-IN")}; at the ${inr(v)} GMP that lot is worth ≈₹${estVal.toLocaleString("en-IN")}${hi?` (${pct>=0?"+":""}${pct.toFixed(2)}% vs ₹${hi})`:""}.`;
+  else note=`GMP <b class="${c}">${inr(v)}</b> per share. Lot size not announced yet, so per-lot P/L is not available.`;
+  const subs=i.subs?`<h3>Subscription</h3>${bars(i.subs)}`:`<h3>Subscription</h3><div class="note">${i.status==="upcoming"?`Bidding opens ${fmt(i.open)}.`.`"No subscription data yet."}</div>`;
   return `<div class="grid">
     <div class="stat"><small>Price band</small><b>${band(i)}</b></div>
     <div class="stat"><small>Lot size</small><b>${lot?lot+" shares":"TBA"}</b></div>
-    <div class="stat"><small>Min. investment</small><b>${app?"₹"+app.toLocaleString("en-IN"):"TBA"}</b></div>
+    <div class="stat"><small>Min. investment</small><b>${cost?"₹"+cost.toLocaleString("en-IN"):"TBA"}</b></div>
     <div class="stat"><small>Issue size</small><b>${i.size?"₹"+i.size+" Cr":"TBA"}</b></div>
     <div class="stat"><small>Open – Close</small><b>${fmt(i.open)} – ${fmt(i.close)}</b></div>
     <div class="stat"><small>Listing date</small><b>${fmt(i.listing)}</b></div></div>
-        <h3>Grey market premium</h3>
-    <div class="verdict">${verdict}${others?`<div class="note">All sources: ${others} (per ${per(i)})</div>`:""}</div>
+    <h3>Grey market premium</h3>
+    <div class="gmpgrid">${tiles}</div>
+    <div class="note">${note}</div>
+    <h3>Source</h3>
+    <div class="srcrow">${srcRow(i)}</div>
     ${subs}`;
 }
 function render(){
@@ -143,7 +187,7 @@ function render(){
   const list=DATA.ipos.filter(i=>tab==="all"||i.status===tab);
   document.getElementById("list").innerHTML=list.map(i=>`<div class="card ${openSet.has(idOf(i))?"open":""}">
     <div class="head" data-id="${esc(idOf(i))}"><div><div class="name">${esc(i.name)}</div><div class="meta">${fmt(i.open)} – ${fmt(i.close)} · ${band(i)}</div></div>
-    <div class="right">${badge(i.status)}<div style="margin-top:6px">${gmpHtml(i)}</div></div></div>
+    <div class="right">${badge(i.status)}<div>${gmpHtml(i)}</div></div></div>
     <div class="body">${detail(i)}</div></div>`).join("")||'<div class="note">No IPOs here.</div>';
   document.querySelectorAll(".head").forEach(hd=>hd.onclick=()=>{const id=hd.dataset.id;openSet.has(id)?openSet.delete(id):openSet.add(id);hd.parentElement.classList.toggle("open")});
 }
