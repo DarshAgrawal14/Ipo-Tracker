@@ -1,33 +1,6 @@
 {
- "updated": "07 Dec 2026, 06:09 PM IST",
+ "updated": "08 Dec 2026, 08:16 AM IST",
  "ipos": [
-  {
-   "name": "Encube Ethicals",
-   "slug": "encube-ethicals-ipo",
-   "open": "2026-12-03",
-   "close": "2026-12-07",
-   "listing": "2026-12-10",
-   "band": [
-    625.0,
-    657.0
-   ],
-   "lot": 22,
-   "size": 2830.79,
-   "status": "open",
-   "gmp": {
-    "investorgain": 234.0,
-    "ipowatch": 228.0
-   },
-   "subs": {
-    "total": 85.96,
-    "qib": 237.95,
-    "nii": 66.15,
-    "rii": 8.31,
-    "snii": 43.21,
-    "bnii": 77.62,
-    "emp": 6.17
-   }
-  },
   {
    "name": "Integris Medtech",
    "slug": "integris-medtech-ipo",
@@ -42,7 +15,7 @@
    "size": 600.0,
    "status": "open",
    "gmp": {
-    "investorgain": 10.0,
+    "investorgain": 7.0,
     "ipowatch": 12.0
    },
    "subs": {
@@ -94,7 +67,7 @@
    "size": 549.79,
    "status": "open",
    "gmp": {
-    "investorgain": 30.0,
+    "investorgain": 14.0,
     "ipowatch": 31.0
    },
    "subs": {
@@ -114,14 +87,15 @@
    "close": "2026-12-09",
    "listing": "2026-12-14",
    "band": [
-    152.0,
+    142.0,
     152.0
    ],
    "lot": 98,
-   "size": 281.2,
+   "size": 98.8,
    "status": "open",
    "gmp": {
-    "investorgain": 13.0
+    "investorgain": 8.0,
+    "ipowatch": 13.0
    },
    "subs": {
     "total": 0.68,
@@ -144,7 +118,7 @@
    ],
    "lot": 60,
    "size": 153.5,
-   "status": "upcoming",
+   "status": "open",
    "gmp": {
     "investorgain": 28.5
    },
@@ -162,7 +136,7 @@
    ],
    "lot": 67,
    "size": 975.0,
-   "status": "upcoming",
+   "status": "open",
    "gmp": {
     "investorgain": 5.0,
     "ipowatch": 10.0
@@ -221,7 +195,7 @@
    "size": 1418.81,
    "status": "upcoming",
    "gmp": {
-    "investorgain": 9.5
+    "investorgain": 8.0
    },
    "subs": null
   },
@@ -240,7 +214,7 @@
    "status": "upcoming",
    "gmp": {
     "ipowatch": 0.0,
-    "investorgain": 25.0
+    "investorgain": 29.0
    },
    "subs": null
   },
@@ -274,7 +248,7 @@
    "size": 3350.0,
    "status": "upcoming",
    "gmp": {
-    "investorgain": 0.8
+    "investorgain": 0.65
    },
    "subs": null
   },
@@ -289,7 +263,7 @@
     172.0
    ],
    "lot": 87,
-   "size": 99.1,
+   "size": 125.16,
    "status": "closed",
    "gmp": {
     "investorgain": 13.0,
@@ -318,7 +292,7 @@
    "size": 175.5,
    "status": "closed",
    "gmp": {
-    "investorgain": 17.0,
+    "investorgain": 10.0,
     "ipowatch": 16.0
    },
    "subs": {
@@ -355,6 +329,33 @@
     "snii": 0.31,
     "bnii": 0.34,
     "emp": 1.88
+   }
+  },
+  {
+   "name": "Encube Ethicals",
+   "slug": "encube-ethicals-ipo",
+   "open": "2026-12-03",
+   "close": "2026-12-07",
+   "listing": "2026-12-10",
+   "band": [
+    625.0,
+    657.0
+   ],
+   "lot": 22,
+   "size": 2830.79,
+   "status": "closed",
+   "gmp": {
+    "investorgain": 239.0,
+    "ipowatch": 228.0
+   },
+   "subs": {
+    "total": 85.96,
+    "qib": 237.95,
+    "nii": 66.15,
+    "rii": 8.31,
+    "snii": 43.21,
+    "bnii": 77.62,
+    "emp": 6.19
    }
   }
  ]
