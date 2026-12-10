@@ -1,57 +1,6 @@
 {
- "updated": "09 Dec 2026, 09:26 PM IST",
+ "updated": "10 Dec 2026, 11:12 PM IST",
  "ipos": [
-  {
-   "name": "Gujarat Victory Forging",
-   "slug": "gujarat-victory-forging-ipo",
-   "open": "2026-12-07",
-   "close": "2026-12-09",
-   "listing": "2026-12-14",
-   "band": [
-    142.0,
-    152.0
-   ],
-   "lot": 98,
-   "size": 98.8,
-   "status": "open",
-   "gmp": {
-    "investorgain": 0.5,
-    "ipowatch": 5.0
-   },
-   "subs": {
-    "total": 2.98,
-    "qib": 1.45,
-    "snii": 4.89,
-    "bnii": 6.41,
-    "nii": 5.9,
-    "rii": 2.61
-   }
-  },
-  {
-   "name": "Mehta Hitech",
-   "slug": "mehta-hitech-ipo",
-   "open": "2026-12-08",
-   "close": "2026-12-10",
-   "listing": "2026-12-15",
-   "band": [
-    240.0,
-    240.0
-   ],
-   "lot": 60,
-   "size": 153.24,
-   "status": "open",
-   "gmp": {
-    "investorgain": 24.0
-   },
-   "subs": {
-    "total": 5.81,
-    "qib": 1.58,
-    "snii": 13.59,
-    "bnii": 13.72,
-    "nii": 13.67,
-    "rii": 5.04
-   }
-  },
   {
    "name": "Milestone Gears",
    "slug": "milestone-gears-ipo",
@@ -63,45 +12,45 @@
     222.0
    ],
    "lot": 67,
-   "size": 975.0,
+   "size": 800.0,
    "status": "open",
    "gmp": {
-    "investorgain": 5.0,
-    "ipowatch": 10.0
+    "investorgain": 1.0,
+    "ipowatch": 1.5
    },
    "subs": {
-    "total": 0.21,
-    "qib": 0.54,
-    "snii": 0.06,
-    "bnii": 0.02,
-    "nii": 0.03,
-    "rii": 0.1
+    "total": 1.06,
+    "qib": 2.87,
+    "snii": 0.47,
+    "bnii": 0.22,
+    "nii": 0.31,
+    "rii": 0.34
    }
   },
   {
-   "name": "InCred Holdings",
-   "slug": "incred-holdings-ipo",
-   "open": "2026-12-09",
-   "close": "2026-12-11",
-   "listing": "2026-12-16",
+   "name": "Mehta Hitech",
+   "slug": "mehta-hitech-ipo",
+   "open": "2026-12-08",
+   "close": "2026-12-10",
+   "listing": "2026-12-15",
    "band": [
-    123.0,
-    130.0
+    225.0,
+    240.0
    ],
-   "lot": 115,
-   "size": 1494.05,
+   "lot": 60,
+   "size": 153.5,
    "status": "open",
    "gmp": {
-    "investorgain": 2.0,
-    "ipowatch": 4.0
+    "investorgain": 21.0,
+    "ipowatch": 23.0
    },
    "subs": {
-    "total": 0.36,
-    "qib": 0.67,
-    "snii": 0.05,
-    "bnii": 0.04,
-    "nii": 0.05,
-    "rii": 0.05
+    "total": 83.03,
+    "qib": 65.14,
+    "snii": 142.98,
+    "bnii": 270.35,
+    "nii": 227.9,
+    "rii": 35.41
    }
   },
   {
@@ -122,12 +71,38 @@
     "ipowatch": 0.0
    },
    "subs": {
-    "total": 0.05,
-    "qib": 0.13,
-    "snii": 0.02,
-    "bnii": 0.01,
-    "nii": 0.01,
-    "rii": 0.03
+    "total": 0.32,
+    "qib": 1.0,
+    "snii": 0.04,
+    "bnii": 0.04,
+    "nii": 0.04,
+    "rii": 0.06
+   }
+  },
+  {
+   "name": "InCred Holdings",
+   "slug": "incred-holdings-ipo",
+   "open": "2026-12-09",
+   "close": "2026-12-11",
+   "listing": "2026-12-16",
+   "band": [
+    123.0,
+    130.0
+   ],
+   "lot": 115,
+   "size": 1494.05,
+   "status": "open",
+   "gmp": {
+    "investorgain": 1.25,
+    "ipowatch": 4.0
+   },
+   "subs": {
+    "total": 0.71,
+    "qib": 2.19,
+    "snii": 0.15,
+    "bnii": 0.15,
+    "nii": 0.15,
+    "rii": 0.13
    }
   },
   {
@@ -141,12 +116,19 @@
     179.0
    ],
    "lot": 83,
-   "size": 1418.81,
-   "status": "upcoming",
+   "size": 1418.39,
+   "status": "open",
    "gmp": {
-    "investorgain": 7.0
+    "investorgain": 2.0
    },
-   "subs": null
+   "subs": {
+    "total": 0.32,
+    "qib": 1.05,
+    "snii": 0.02,
+    "bnii": 0.01,
+    "nii": 0.01,
+    "rii": 0.04
+   }
   },
   {
    "name": "Lalbaba Engineering",
@@ -160,10 +142,35 @@
    ],
    "lot": 35,
    "size": 967.0,
-   "status": "upcoming",
+   "status": "open",
    "gmp": {
     "ipowatch": 0.0,
-    "investorgain": 75.0
+    "investorgain": 82.0
+   },
+   "subs": {
+    "total": 0.41,
+    "qib": 0.06,
+    "snii": 0.86,
+    "bnii": 0.54,
+    "nii": 0.65,
+    "rii": 0.51
+   }
+  },
+  {
+   "name": "OYO",
+   "slug": "oyo-ipo",
+   "open": "2026-12-11",
+   "close": "2026-12-15",
+   "listing": "2026-12-18",
+   "band": [
+    13.0,
+    13.0
+   ],
+   "lot": 1153,
+   "size": 3350.0,
+   "status": "upcoming",
+   "gmp": {
+    "investorgain": 0.75
    },
    "subs": null
   },
@@ -181,52 +188,9 @@
    "size": 1329.57,
    "status": "upcoming",
    "gmp": {
-    "investorgain": 29.0
+    "investorgain": 40.0
    },
    "subs": null
-  },
-  {
-   "name": "OYO",
-   "slug": "oyo-ipo",
-   "open": "2026-12-11",
-   "close": "2026-12-15",
-   "listing": "2026-12-18",
-   "band": [
-    13.0,
-    13.0
-   ],
-   "lot": 1153,
-   "size": 3350.0,
-   "status": "upcoming",
-   "gmp": {
-    "investorgain": 0.35
-   },
-   "subs": null
-  },
-  {
-   "name": "Bombay Coated and Special Steels",
-   "slug": "bombay-coated-and-special-steels-ipo",
-   "open": "2026-10-29",
-   "close": "2026-11-02",
-   "listing": "2026-11-05",
-   "band": [
-    82.0,
-    82.0
-   ],
-   "lot": 182,
-   "size": 183.06,
-   "status": "closed",
-   "gmp": {
-    "investorgain": 8.0
-   },
-   "subs": {
-    "total": 63.89,
-    "qib": 37.32,
-    "snii": 113.44,
-    "bnii": 192.94,
-    "nii": 166.44,
-    "rii": 35.46
-   }
   },
   {
    "name": "Crystal Crop Protection",
@@ -396,7 +360,7 @@
    "size": 2830.79,
    "status": "closed",
    "gmp": {
-    "investorgain": 222.0,
+    "investorgain": 213.0,
     "ipowatch": 229.0
    },
    "subs": {
@@ -407,6 +371,59 @@
     "snii": 43.21,
     "bnii": 77.62,
     "emp": 6.19
+   }
+  },
+  {
+   "name": "Tmc Transformers (India)",
+   "slug": "tmc-transformers-india-ipo",
+   "open": "2026-12-04",
+   "close": "2026-12-08",
+   "listing": "2026-12-11",
+   "band": [
+    611.0,
+    642.0
+   ],
+   "lot": 23,
+   "size": 549.79,
+   "status": "closed",
+   "gmp": {
+    "investorgain": 14.0,
+    "ipowatch": 13.0
+   },
+   "subs": {
+    "total": 3.5,
+    "qib": 1.98,
+    "nii": 5.33,
+    "rii": 5.35,
+    "snii": 4.87,
+    "bnii": 5.56,
+    "emp": 1.68
+   }
+  },
+  {
+   "name": "Integris Medtech",
+   "slug": "integris-medtech-ipo",
+   "open": "2026-12-04",
+   "close": "2026-12-08",
+   "listing": "2026-12-11",
+   "band": [
+    450.0,
+    473.0
+   ],
+   "lot": 31,
+   "size": 600.0,
+   "status": "closed",
+   "gmp": {
+    "investorgain": 12.0,
+    "ipowatch": 13.0
+   },
+   "subs": {
+    "total": 1.97,
+    "qib": 1.52,
+    "nii": 2.85,
+    "rii": 2.0,
+    "snii": 3.12,
+    "bnii": 2.72
    }
   },
   {
@@ -436,56 +453,29 @@
    }
   },
   {
-   "name": "Integris Medtech",
-   "slug": "integris-medtech-ipo",
-   "open": "2026-12-04",
-   "close": "2026-12-08",
-   "listing": "2026-12-11",
+   "name": "Gujarat Victory Forging",
+   "slug": "gujarat-victory-forging-ipo",
+   "open": "2026-12-07",
+   "close": "2026-12-09",
+   "listing": "2026-12-14",
    "band": [
-    450.0,
-    473.0
+    142.0,
+    152.0
    ],
-   "lot": 31,
-   "size": 600.0,
+   "lot": 98,
+   "size": 98.8,
    "status": "closed",
    "gmp": {
-    "investorgain": 3.5,
-    "ipowatch": 3.5
+    "investorgain": 0.5,
+    "ipowatch": 0.5
    },
    "subs": {
-    "total": 1.97,
-    "qib": 1.52,
-    "nii": 2.85,
-    "rii": 2.0,
-    "snii": 3.12,
-    "bnii": 2.72
-   }
-  },
-  {
-   "name": "Tmc Transformers (India)",
-   "slug": "tmc-transformers-india-ipo",
-   "open": "2026-12-04",
-   "close": "2026-12-08",
-   "listing": "2026-12-11",
-   "band": [
-    611.0,
-    642.0
-   ],
-   "lot": 23,
-   "size": 549.79,
-   "status": "closed",
-   "gmp": {
-    "investorgain": 5.0,
-    "ipowatch": 5.0
-   },
-   "subs": {
-    "total": 3.5,
-    "qib": 1.98,
-    "nii": 5.33,
-    "rii": 5.35,
-    "snii": 4.87,
-    "bnii": 5.56,
-    "emp": 1.68
+    "total": 2.98,
+    "qib": 1.45,
+    "snii": 4.89,
+    "bnii": 6.41,
+    "nii": 5.9,
+    "rii": 2.61
    }
   }
  ]
