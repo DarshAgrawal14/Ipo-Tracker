@@ -1,58 +1,6 @@
 {
- "updated": "10 Dec 2026, 11:12 PM IST",
+ "updated": "12 Dec 2026, 12:30 AM IST",
  "ipos": [
-  {
-   "name": "Milestone Gears",
-   "slug": "milestone-gears-ipo",
-   "open": "2026-12-08",
-   "close": "2026-12-10",
-   "listing": "2026-12-15",
-   "band": [
-    211.0,
-    222.0
-   ],
-   "lot": 67,
-   "size": 800.0,
-   "status": "open",
-   "gmp": {
-    "investorgain": 1.0,
-    "ipowatch": 1.5
-   },
-   "subs": {
-    "total": 1.06,
-    "qib": 2.87,
-    "snii": 0.47,
-    "bnii": 0.22,
-    "nii": 0.31,
-    "rii": 0.34
-   }
-  },
-  {
-   "name": "Mehta Hitech",
-   "slug": "mehta-hitech-ipo",
-   "open": "2026-12-08",
-   "close": "2026-12-10",
-   "listing": "2026-12-15",
-   "band": [
-    225.0,
-    240.0
-   ],
-   "lot": 60,
-   "size": 153.5,
-   "status": "open",
-   "gmp": {
-    "investorgain": 21.0,
-    "ipowatch": 23.0
-   },
-   "subs": {
-    "total": 83.03,
-    "qib": 65.14,
-    "snii": 142.98,
-    "bnii": 270.35,
-    "nii": 227.9,
-    "rii": 35.41
-   }
-  },
   {
    "name": "Veritas Finance",
    "slug": "veritas-finance-ipo",
@@ -64,19 +12,19 @@
     351.0
    ],
    "lot": 42,
-   "size": 1183.57,
+   "size": 900.0,
    "status": "open",
    "gmp": {
     "investorgain": 3.0,
-    "ipowatch": 0.0
+    "ipowatch": 2.0
    },
    "subs": {
-    "total": 0.32,
-    "qib": 1.0,
-    "snii": 0.04,
-    "bnii": 0.04,
-    "nii": 0.04,
-    "rii": 0.06
+    "total": 1.1,
+    "qib": 3.13,
+    "snii": 0.27,
+    "bnii": 0.69,
+    "nii": 0.55,
+    "rii": 0.17
    }
   },
   {
@@ -90,44 +38,19 @@
     130.0
    ],
    "lot": 115,
-   "size": 1494.05,
+   "size": 750.0,
    "status": "open",
    "gmp": {
-    "investorgain": 1.25,
-    "ipowatch": 4.0
+    "investorgain": 0.85,
+    "ipowatch": 2.0
    },
    "subs": {
-    "total": 0.71,
-    "qib": 2.19,
-    "snii": 0.15,
-    "bnii": 0.15,
-    "nii": 0.15,
-    "rii": 0.13
-   }
-  },
-  {
-   "name": "Social Worth Technologies",
-   "slug": "social-worth-technologies-ipo",
-   "open": "2026-12-10",
-   "close": "2026-12-14",
-   "listing": "2026-12-17",
-   "band": [
-    179.0,
-    179.0
-   ],
-   "lot": 83,
-   "size": 1418.39,
-   "status": "open",
-   "gmp": {
-    "investorgain": 2.0
-   },
-   "subs": {
-    "total": 0.32,
-    "qib": 1.05,
-    "snii": 0.02,
-    "bnii": 0.01,
-    "nii": 0.01,
-    "rii": 0.04
+    "total": 4.5,
+    "qib": 13.05,
+    "snii": 1.69,
+    "bnii": 1.89,
+    "nii": 1.82,
+    "rii": 0.91
    }
   },
   {
@@ -137,23 +60,49 @@
    "close": "2026-12-14",
    "listing": "2026-12-17",
    "band": [
-    422.0,
+    400.0,
     422.0
    ],
    "lot": 35,
-   "size": 967.0,
+   "size": 680.0,
    "status": "open",
    "gmp": {
-    "ipowatch": 0.0,
-    "investorgain": 82.0
+    "ipowatch": 81.0,
+    "investorgain": 80.0
    },
    "subs": {
-    "total": 0.41,
-    "qib": 0.06,
-    "snii": 0.86,
-    "bnii": 0.54,
-    "nii": 0.65,
-    "rii": 0.51
+    "total": 1.59,
+    "qib": 0.07,
+    "snii": 3.71,
+    "bnii": 2.38,
+    "nii": 2.83,
+    "rii": 1.97
+   }
+  },
+  {
+   "name": "Social Worth Technologies",
+   "slug": "social-worth-technologies-ipo",
+   "open": "2026-12-10",
+   "close": "2026-12-14",
+   "listing": "2026-12-17",
+   "band": [
+    170.0,
+    179.0
+   ],
+   "lot": 83,
+   "size": 750.42,
+   "status": "open",
+   "gmp": {
+    "investorgain": 4.0,
+    "ipowatch": 2.0
+   },
+   "subs": {
+    "total": 0.39,
+    "qib": 1.2,
+    "snii": 0.05,
+    "bnii": 0.06,
+    "nii": 0.05,
+    "rii": 0.07
    }
   },
   {
@@ -168,11 +117,13 @@
    ],
    "lot": 1153,
    "size": 3350.0,
-   "status": "upcoming",
+   "status": "open",
    "gmp": {
-    "investorgain": 0.75
+    "investorgain": 0.45
    },
-   "subs": null
+   "subs": {
+    "total": 0.44
+   }
   },
   {
    "name": "Atomberg Technologies",
@@ -181,66 +132,114 @@
    "close": "2026-12-15",
    "listing": "2026-12-18",
    "band": [
-    127.0,
+    120.0,
     127.0
    ],
    "lot": 118,
-   "size": 1329.57,
+   "size": 425.0,
+   "status": "open",
+   "gmp": {
+    "investorgain": 50.0,
+    "ipowatch": 41.0
+   },
+   "subs": {
+    "total": 2.42,
+    "qib": 0.97,
+    "snii": 3.89,
+    "bnii": 2.16,
+    "nii": 2.74,
+    "rii": 4.94
+   }
+  },
+  {
+   "name": "Sillverton Industries",
+   "slug": "sillverton-industries-ipo",
+   "open": "2026-12-16",
+   "close": "2026-12-18",
+   "listing": "2026-12-23",
+   "band": [
+    72.0,
+    72.0
+   ],
+   "lot": 208,
+   "size": 425.0,
    "status": "upcoming",
    "gmp": {
-    "investorgain": 40.0
+    "investorgain": 10.0
    },
    "subs": null
   },
   {
-   "name": "Crystal Crop Protection",
-   "slug": "crystal-crop-protection-ipo",
-   "open": "2026-11-18",
-   "close": "2026-11-20",
-   "listing": "2026-11-26",
+   "name": "Svatantra Microfin",
+   "slug": "svatantra-microfin-ipo",
+   "open": "2026-12-16",
+   "close": "2026-12-18",
+   "listing": "2026-12-23",
    "band": [
-    272.0,
-    272.0
+    110.0,
+    110.0
    ],
-   "lot": 55,
-   "size": 455.72,
-   "status": "closed",
+   "lot": 136,
+   "size": 2116.21,
+   "status": "upcoming",
    "gmp": {
-    "investorgain": 17.0
+    "investorgain": 6.0
    },
-   "subs": {
-    "total": 17.68,
-    "qib": 15.81,
-    "snii": 27.11,
-    "bnii": 45.19,
-    "nii": 39.16,
-    "rii": 9.71
-   }
+   "subs": null
   },
   {
-   "name": "Mahanadi Coalfields",
-   "slug": "mahanadi-coalfields-ipo",
-   "open": "2026-11-19",
-   "close": "2026-11-23",
-   "listing": "2026-11-27",
+   "name": "Appl Containers",
+   "slug": "appl-containers-ipo",
+   "open": "2026-12-17",
+   "close": "2026-12-21",
+   "listing": "2026-12-24",
    "band": [
-    136.0,
-    136.0
+    774.0,
+    819.0
    ],
-   "lot": 110,
-   "size": 8981.12,
-   "status": "closed",
+   "lot": 18,
+   "size": 100.74,
+   "status": "upcoming",
    "gmp": {
-    "investorgain": 0.7
+    "ipowatch": 0.0
    },
-   "subs": {
-    "total": 1.52,
-    "qib": 4.95,
-    "snii": 0.75,
-    "bnii": 0.62,
-    "nii": 0.66,
-    "rii": 0.48
-   }
+   "subs": null
+  },
+  {
+   "name": "Anjali Labtech",
+   "slug": "anjali-labtech-ipo",
+   "open": "2026-12-18",
+   "close": "2026-12-22",
+   "listing": "2026-12-28",
+   "band": [
+    null,
+    null
+   ],
+   "lot": null,
+   "size": 925.0,
+   "status": "upcoming",
+   "gmp": {
+    "ipowatch": 0.0
+   },
+   "subs": null
+  },
+  {
+   "name": "NDR InvIT Trust InvIT",
+   "slug": "ndr-invit-trust-invit",
+   "open": "2026-12-18",
+   "close": "2026-12-22",
+   "listing": "2026-12-28",
+   "band": [
+    null,
+    null
+   ],
+   "lot": null,
+   "size": 450.0,
+   "status": "upcoming",
+   "gmp": {
+    "ipowatch": 0.0
+   },
+   "subs": null
   },
   {
    "name": "Foodlink F&B Holdings",
@@ -294,32 +293,6 @@
    }
   },
   {
-   "name": "Monomark Engineering",
-   "slug": "monomark-engineering-ipo",
-   "open": "2026-12-02",
-   "close": "2026-12-04",
-   "listing": "2026-12-09",
-   "band": [
-    60.0,
-    65.0
-   ],
-   "lot": 225,
-   "size": 175.5,
-   "status": "closed",
-   "gmp": {
-    "investorgain": 12.75,
-    "ipowatch": 10.0
-   },
-   "subs": {
-    "total": 139.82,
-    "qib": 133.27,
-    "nii": 270.71,
-    "rii": 87.35,
-    "snii": 263.26,
-    "bnii": 274.43
-   }
-  },
-  {
    "name": "Swara Baby Products",
    "slug": "swara-baby-products-ipo",
    "open": "2026-12-02",
@@ -344,6 +317,32 @@
     "snii": 0.31,
     "bnii": 0.34,
     "emp": 1.88
+   }
+  },
+  {
+   "name": "Monomark Engineering",
+   "slug": "monomark-engineering-ipo",
+   "open": "2026-12-02",
+   "close": "2026-12-04",
+   "listing": "2026-12-09",
+   "band": [
+    60.0,
+    65.0
+   ],
+   "lot": 225,
+   "size": 175.5,
+   "status": "closed",
+   "gmp": {
+    "investorgain": 12.75,
+    "ipowatch": 10.0
+   },
+   "subs": {
+    "total": 139.82,
+    "qib": 133.27,
+    "nii": 270.71,
+    "rii": 87.35,
+    "snii": 263.26,
+    "bnii": 274.43
    }
   },
   {
@@ -374,6 +373,32 @@
    }
   },
   {
+   "name": "Travelstack Tech",
+   "slug": "travelstack-tech-ipo",
+   "open": "2026-12-04",
+   "close": "2026-12-08",
+   "listing": "2026-12-11",
+   "band": [
+    166.0,
+    175.0
+   ],
+   "lot": 85,
+   "size": 662.65,
+   "status": "closed",
+   "gmp": {
+    "investorgain": 2.5,
+    "ipowatch": 0.0
+   },
+   "subs": {
+    "total": 0.96,
+    "qib": 1.42,
+    "nii": 0.12,
+    "rii": 0.81,
+    "snii": 0.17,
+    "bnii": 0.09
+   }
+  },
+  {
    "name": "Tmc Transformers (India)",
    "slug": "tmc-transformers-india-ipo",
    "open": "2026-12-04",
@@ -384,7 +409,7 @@
     642.0
    ],
    "lot": 23,
-   "size": 549.79,
+   "size": 550.0,
    "status": "closed",
    "gmp": {
     "investorgain": 14.0,
@@ -411,7 +436,7 @@
     473.0
    ],
    "lot": 31,
-   "size": 600.0,
+   "size": 1112.6,
    "status": "closed",
    "gmp": {
     "investorgain": 12.0,
@@ -424,32 +449,6 @@
     "rii": 2.0,
     "snii": 3.12,
     "bnii": 2.72
-   }
-  },
-  {
-   "name": "Travelstack Tech",
-   "slug": "travelstack-tech-ipo",
-   "open": "2026-12-04",
-   "close": "2026-12-08",
-   "listing": "2026-12-11",
-   "band": [
-    166.0,
-    175.0
-   ],
-   "lot": 85,
-   "size": 200.0,
-   "status": "closed",
-   "gmp": {
-    "investorgain": 2.5,
-    "ipowatch": 0.0
-   },
-   "subs": {
-    "total": 0.96,
-    "qib": 1.42,
-    "nii": 0.12,
-    "rii": 0.81,
-    "snii": 0.17,
-    "bnii": 0.09
    }
   },
   {
@@ -476,6 +475,58 @@
     "bnii": 6.41,
     "nii": 5.9,
     "rii": 2.61
+   }
+  },
+  {
+   "name": "Mehta Hitech",
+   "slug": "mehta-hitech-ipo",
+   "open": "2026-12-08",
+   "close": "2026-12-10",
+   "listing": "2026-12-15",
+   "band": [
+    225.0,
+    240.0
+   ],
+   "lot": 60,
+   "size": 153.5,
+   "status": "closed",
+   "gmp": {
+    "investorgain": 24.0,
+    "ipowatch": 21.0
+   },
+   "subs": {
+    "total": 83.03,
+    "qib": 65.14,
+    "snii": 142.98,
+    "bnii": 270.35,
+    "nii": 227.9,
+    "rii": 35.41
+   }
+  },
+  {
+   "name": "Milestone Gears",
+   "slug": "milestone-gears-ipo",
+   "open": "2026-12-08",
+   "close": "2026-12-10",
+   "listing": "2026-12-15",
+   "band": [
+    211.0,
+    222.0
+   ],
+   "lot": 67,
+   "size": 800.0,
+   "status": "closed",
+   "gmp": {
+    "investorgain": 0.5,
+    "ipowatch": 1.0
+   },
+   "subs": {
+    "total": 1.06,
+    "qib": 2.87,
+    "snii": 0.47,
+    "bnii": 0.22,
+    "nii": 0.31,
+    "rii": 0.34
    }
   }
  ]
