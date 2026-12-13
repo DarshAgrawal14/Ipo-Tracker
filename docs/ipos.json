@@ -1,5 +1,5 @@
 {
- "updated": "12 Dec 2026, 11:13 PM IST",
+ "updated": "13 Dec 2026, 10:30 PM IST",
  "ipos": [
   {
    "name": "Lalbaba Engineering",
@@ -16,7 +16,7 @@
    "status": "open",
    "gmp": {
     "ipowatch": 82.0,
-    "investorgain": 83.0
+    "investorgain": 82.0
    },
    "subs": {
     "total": 1.59,
@@ -41,7 +41,7 @@
    "size": 750.42,
    "status": "open",
    "gmp": {
-    "investorgain": 4.5,
+    "investorgain": 6.0,
     "ipowatch": 3.0
    },
    "subs": {
@@ -67,7 +67,7 @@
    "size": 3350.0,
    "status": "open",
    "gmp": {
-    "investorgain": 0.55
+    "investorgain": 0.5
    },
    "subs": {
     "total": 0.44
@@ -87,7 +87,7 @@
    "size": 425.0,
    "status": "open",
    "gmp": {
-    "investorgain": 60.0,
+    "investorgain": 65.0,
     "ipowatch": 45.0
    },
    "subs": {
@@ -131,7 +131,7 @@
    "size": 2116.21,
    "status": "upcoming",
    "gmp": {
-    "investorgain": 5.0
+    "investorgain": 9.0
    },
    "subs": null
   },
@@ -149,7 +149,7 @@
    "size": null,
    "status": "upcoming",
    "gmp": {
-    "investorgain": 128.0
+    "investorgain": 120.0
    },
    "subs": null
   },
@@ -494,7 +494,7 @@
    "size": 800.0,
    "status": "closed",
    "gmp": {
-    "investorgain": 2.0,
+    "investorgain": 8.0,
     "ipowatch": 0.5
    },
    "subs": {
@@ -546,7 +546,7 @@
    "size": 750.0,
    "status": "closed",
    "gmp": {
-    "investorgain": 0.75,
+    "investorgain": 0.5,
     "ipowatch": 0.85
    },
    "subs": {
