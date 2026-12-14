@@ -1,5 +1,5 @@
 {
- "updated": "13 Dec 2026, 10:30 PM IST",
+ "updated": "15 Dec 2026, 12:00 AM IST",
  "ipos": [
   {
    "name": "Lalbaba Engineering",
@@ -16,15 +16,15 @@
    "status": "open",
    "gmp": {
     "ipowatch": 82.0,
-    "investorgain": 82.0
+    "investorgain": 97.0
    },
    "subs": {
-    "total": 1.59,
-    "qib": 0.07,
-    "snii": 3.71,
-    "bnii": 2.38,
-    "nii": 2.83,
-    "rii": 1.97
+    "total": 66.16,
+    "qib": 148.87,
+    "snii": 57.05,
+    "bnii": 77.63,
+    "nii": 70.77,
+    "rii": 16.92
    }
   },
   {
@@ -38,39 +38,19 @@
     179.0
    ],
    "lot": 83,
-   "size": 750.42,
+   "size": 750.0,
    "status": "open",
    "gmp": {
-    "investorgain": 6.0,
-    "ipowatch": 3.0
+    "investorgain": 2.25,
+    "ipowatch": 5.0
    },
    "subs": {
-    "total": 0.39,
-    "qib": 1.2,
-    "snii": 0.05,
-    "bnii": 0.06,
-    "nii": 0.05,
-    "rii": 0.07
-   }
-  },
-  {
-   "name": "OYO",
-   "slug": "oyo-ipo",
-   "open": "2026-12-11",
-   "close": "2026-12-15",
-   "listing": "2026-12-18",
-   "band": [
-    13.0,
-    13.0
-   ],
-   "lot": 1153,
-   "size": 3350.0,
-   "status": "open",
-   "gmp": {
-    "investorgain": 0.5
-   },
-   "subs": {
-    "total": 0.44
+    "total": 2.85,
+    "qib": 7.3,
+    "snii": 1.22,
+    "bnii": 2.62,
+    "nii": 2.15,
+    "rii": 0.61
    }
   },
   {
@@ -87,16 +67,36 @@
    "size": 425.0,
    "status": "open",
    "gmp": {
-    "investorgain": 65.0,
-    "ipowatch": 45.0
+    "investorgain": 52.0,
+    "ipowatch": 62.0
    },
    "subs": {
-    "total": 2.42,
-    "qib": 0.97,
-    "snii": 3.89,
-    "bnii": 2.16,
-    "nii": 2.74,
-    "rii": 4.94
+    "total": 15.74,
+    "qib": 1.08,
+    "snii": 38.99,
+    "bnii": 39.63,
+    "nii": 35.3,
+    "rii": 30.67
+   }
+  },
+  {
+   "name": "OYO",
+   "slug": "oyo-ipo",
+   "open": "2026-12-11",
+   "close": "2026-12-15",
+   "listing": "2026-12-18",
+   "band": [
+    13.0,
+    13.0
+   ],
+   "lot": 1153,
+   "size": 3350.0,
+   "status": "open",
+   "gmp": {
+    "investorgain": 0.25
+   },
+   "subs": {
+    "total": 0.87
    }
   },
   {
@@ -113,7 +113,7 @@
    "size": 425.0,
    "status": "upcoming",
    "gmp": {
-    "investorgain": 7.0
+    "investorgain": 9.0
    },
    "subs": null
   },
@@ -131,40 +131,22 @@
    "size": 2116.21,
    "status": "upcoming",
    "gmp": {
-    "investorgain": 9.0
+    "investorgain": 5.0
    },
    "subs": null
   },
   {
-   "name": "Carlsberg India",
-   "slug": "carlsberg-india-ipo",
+   "name": "Hotel Polo Towers",
+   "slug": "hotel-polo-towers-ipo",
    "open": "2026-12-17",
    "close": "2026-12-21",
    "listing": "2026-12-24",
    "band": [
-    null,
-    null
+    255.0,
+    268.0
    ],
-   "lot": null,
-   "size": null,
-   "status": "upcoming",
-   "gmp": {
-    "investorgain": 120.0
-   },
-   "subs": null
-  },
-  {
-   "name": "Ujin Pharma",
-   "slug": "ujin-pharma-ipo",
-   "open": "2026-12-17",
-   "close": "2026-12-21",
-   "listing": "2026-12-24",
-   "band": [
-    null,
-    null
-   ],
-   "lot": null,
-   "size": null,
+   "lot": 55,
+   "size": 250.0,
    "status": "upcoming",
    "gmp": {
     "ipowatch": 0.0
@@ -182,47 +164,49 @@
     819.0
    ],
    "lot": 18,
-   "size": 306.72,
+   "size": 100.74,
    "status": "upcoming",
    "gmp": {
-    "ipowatch": 0.0,
-    "investorgain": 18.0
+    "ipowatch": 17.0,
+    "investorgain": 24.0
    },
    "subs": null
   },
   {
-   "name": "Hotel Polo Towers",
-   "slug": "hotel-polo-towers-ipo",
+   "name": "Ujin Pharma",
+   "slug": "ujin-pharma-ipo",
    "open": "2026-12-17",
    "close": "2026-12-21",
    "listing": "2026-12-24",
    "band": [
-    null,
-    null
+    145.0,
+    153.0
    ],
-   "lot": null,
-   "size": 250.0,
+   "lot": 90,
+   "size": 181.6,
    "status": "upcoming",
    "gmp": {
-    "ipowatch": 0.0
+    "ipowatch": 0.0,
+    "investorgain": 5.0
    },
    "subs": null
   },
   {
-   "name": "NDR InvIT Trust InvIT",
-   "slug": "ndr-invit-trust-invit",
-   "open": "2026-12-18",
-   "close": "2026-12-22",
-   "listing": "2026-12-28",
+   "name": "Carlsberg India",
+   "slug": "carlsberg-india-ipo",
+   "open": "2026-12-17",
+   "close": "2026-12-21",
+   "listing": "2026-12-24",
    "band": [
-    null,
-    null
+    404.0,
+    425.0
    ],
-   "lot": null,
-   "size": 450.0,
+   "lot": 35,
+   "size": 3672.8,
    "status": "upcoming",
    "gmp": {
-    "ipowatch": 0.0
+    "investorgain": 97.0,
+    "ipowatch": 120.0
    },
    "subs": null
   },
@@ -240,34 +224,28 @@
    "size": 925.0,
    "status": "upcoming",
    "gmp": {
-    "ipowatch": 0.0
+    "ipowatch": 200.0,
+    "investorgain": 210.0
    },
    "subs": null
   },
   {
-   "name": "Foodlink F&B Holdings",
-   "slug": "foodlink-fb-ipo",
-   "open": "2026-11-26",
-   "close": "2026-11-30",
-   "listing": "2026-12-03",
+   "name": "NDR InvIT Trust InvIT",
+   "slug": "ndr-invit-trust-invit",
+   "open": "2026-12-18",
+   "close": "2026-12-22",
+   "listing": "2026-12-31",
    "band": [
-    191.0,
-    191.0
+    null,
+    null
    ],
-   "lot": 78,
-   "size": 360.76,
-   "status": "closed",
+   "lot": null,
+   "size": 450.0,
+   "status": "upcoming",
    "gmp": {
-    "investorgain": 1.5
+    "ipowatch": 0.0
    },
-   "subs": {
-    "total": 3.1,
-    "qib": 1.77,
-    "snii": 3.32,
-    "bnii": 2.81,
-    "nii": 2.98,
-    "rii": 7.31
-   }
+   "subs": null
   },
   {
    "name": "Matangi Rubber",
@@ -296,32 +274,6 @@
    }
   },
   {
-   "name": "Monomark Engineering",
-   "slug": "monomark-engineering-ipo",
-   "open": "2026-12-02",
-   "close": "2026-12-04",
-   "listing": "2026-12-09",
-   "band": [
-    60.0,
-    65.0
-   ],
-   "lot": 225,
-   "size": 175.5,
-   "status": "closed",
-   "gmp": {
-    "investorgain": 12.75,
-    "ipowatch": 10.0
-   },
-   "subs": {
-    "total": 139.82,
-    "qib": 133.27,
-    "nii": 270.71,
-    "rii": 87.35,
-    "snii": 263.26,
-    "bnii": 274.43
-   }
-  },
-  {
    "name": "Swara Baby Products",
    "slug": "swara-baby-products-ipo",
    "open": "2026-12-02",
@@ -346,6 +298,32 @@
     "snii": 0.31,
     "bnii": 0.34,
     "emp": 1.88
+   }
+  },
+  {
+   "name": "Monomark Engineering",
+   "slug": "monomark-engineering-ipo",
+   "open": "2026-12-02",
+   "close": "2026-12-04",
+   "listing": "2026-12-09",
+   "band": [
+    60.0,
+    65.0
+   ],
+   "lot": 225,
+   "size": 175.5,
+   "status": "closed",
+   "gmp": {
+    "investorgain": 12.75,
+    "ipowatch": 10.0
+   },
+   "subs": {
+    "total": 139.82,
+    "qib": 133.27,
+    "nii": 270.71,
+    "rii": 87.35,
+    "snii": 263.26,
+    "bnii": 274.43
    }
   },
   {
@@ -465,7 +443,7 @@
     152.0
    ],
    "lot": 98,
-   "size": 98.8,
+   "size": 281.2,
    "status": "closed",
    "gmp": {
     "investorgain": 0.5,
@@ -478,32 +456,6 @@
     "bnii": 6.41,
     "nii": 5.9,
     "rii": 2.61
-   }
-  },
-  {
-   "name": "Milestone Gears",
-   "slug": "milestone-gears-ipo",
-   "open": "2026-12-08",
-   "close": "2026-12-10",
-   "listing": "2026-12-15",
-   "band": [
-    211.0,
-    222.0
-   ],
-   "lot": 67,
-   "size": 800.0,
-   "status": "closed",
-   "gmp": {
-    "investorgain": 8.0,
-    "ipowatch": 0.5
-   },
-   "subs": {
-    "total": 1.06,
-    "qib": 2.87,
-    "snii": 0.47,
-    "bnii": 0.22,
-    "nii": 0.31,
-    "rii": 0.34
    }
   },
   {
@@ -520,8 +472,8 @@
    "size": 153.5,
    "status": "closed",
    "gmp": {
-    "investorgain": 25.0,
-    "ipowatch": 23.0
+    "investorgain": 26.0,
+    "ipowatch": 24.0
    },
    "subs": {
     "total": 83.03,
@@ -530,6 +482,32 @@
     "bnii": 270.35,
     "nii": 227.9,
     "rii": 35.41
+   }
+  },
+  {
+   "name": "Milestone Gears",
+   "slug": "milestone-gears-ipo",
+   "open": "2026-12-08",
+   "close": "2026-12-10",
+   "listing": "2026-12-15",
+   "band": [
+    211.0,
+    222.0
+   ],
+   "lot": 67,
+   "size": 800.0,
+   "status": "closed",
+   "gmp": {
+    "investorgain": 6.0,
+    "ipowatch": 8.0
+   },
+   "subs": {
+    "total": 1.06,
+    "qib": 2.87,
+    "snii": 0.47,
+    "bnii": 0.22,
+    "nii": 0.31,
+    "rii": 0.34
    }
   },
   {
@@ -547,7 +525,7 @@
    "status": "closed",
    "gmp": {
     "investorgain": 0.5,
-    "ipowatch": 0.85
+    "ipowatch": 0.5
    },
    "subs": {
     "total": 4.5,
