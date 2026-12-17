@@ -1,64 +1,64 @@
 {
- "updated": "16 Dec 2026, 07:27 PM IST",
+ "updated": "17 Dec 2026, 02:45 PM IST",
  "ipos": [
-  {
-   "name": "Svatantra Microfin",
-   "slug": "svatantra-microfin-ipo",
-   "open": "2026-12-16",
-   "close": "2026-12-18",
-   "listing": "2026-12-23",
-   "band": [
-    104.0,
-    110.0
-   ],
-   "lot": 136,
-   "size": 1366.21,
-   "status": "open",
-   "gmp": {
-    "investorgain": 1.0,
-    "ipowatch": 2.0
-   },
-   "subs": {
-    "total": 0.4,
-    "qib": 1.13,
-    "snii": 0.1,
-    "bnii": 0.03,
-    "nii": 0.05,
-    "rii": 0.12
-   }
-  },
   {
    "name": "Sillverton Industries",
    "slug": "sillverton-industries-ipo",
-   "open": "2026-12-16",
-   "close": "2026-12-18",
-   "listing": "2026-12-23",
+   "open": "2026-12-18",
+   "close": "2026-12-21",
+   "listing": "2026-12-17",
    "band": [
     68.0,
     72.0
    ],
    "lot": 208,
    "size": 255.8,
-   "status": "open",
+   "status": "upcoming",
    "gmp": {
     "investorgain": 6.0,
     "ipowatch": 10.0
    },
    "subs": {
-    "total": 1.09,
-    "qib": 0.75,
-    "snii": 0.93,
-    "bnii": 3.37,
-    "nii": 2.56,
-    "rii": 0.65
+    "total": 1.77,
+    "qib": 0.93,
+    "snii": 2.01,
+    "bnii": 3.96,
+    "nii": 3.31,
+    "rii": 1.59
+   }
+  },
+  {
+   "name": "Svatantra Microfin",
+   "slug": "svatantra-microfin-ipo",
+   "open": "2026-12-18",
+   "close": "2026-12-21",
+   "listing": "2026-12-17",
+   "band": [
+    104.0,
+    110.0
+   ],
+   "lot": 136,
+   "size": 1366.21,
+   "status": "upcoming",
+   "gmp": {
+    "investorgain": 1.0,
+    "ipowatch": 2.0
+   },
+   "subs": {
+    "total": 0.47,
+    "qib": 1.13,
+    "snii": 0.2,
+    "bnii": 0.07,
+    "nii": 0.12,
+    "rii": 0.24
    }
   },
   {
    "name": "Carlsberg India",
    "slug": "carlsberg-india-ipo",
-   "open": "2026-12-17",
-   "close": "2026-12-21",
-   "listing": "2026-12-24",
+   "open": "2026-12-21",
+   "close": "2026-12-22",
+   "listing": "2026-12-17",
    "band": [
     404.0,
     425.0
@@ -70,58 +70,104 @@
     "investorgain": 90.0,
     "ipowatch": 100.0
    },
-   "subs": null
-  },
-  {
-   "name": "Ujin Pharma",
-   "slug": "ujin-pharma-ipo",
-   "open": "2026-12-17",
-   "close": "2026-12-21",
-   "listing": "2026-12-24",
-   "band": [
-    145.0,
-    153.0
-   ],
-   "lot": 90,
-   "size": 293.02,
-   "status": "upcoming",
-   "gmp": {
-    "ipowatch": 5.0,
-    "investorgain": 5.0
-   },
-   "subs": null
-  },
-  {
-   "name": "Appl Containers",
-   "slug": "appl-containers-ipo",
-   "open": "2026-12-17",
-   "close": "2026-12-21",
-   "listing": "2026-12-24",
-   "band": [
-    774.0,
-    819.0
-   ],
-   "lot": 18,
-   "size": 306.72,
-   "status": "upcoming",
-   "gmp": {
-    "ipowatch": 24.0,
-    "investorgain": 26.0
-   },
-   "subs": null
+   "subs": {
+    "qib": 0.22,
+    "snii": 1.28,
+    "bnii": 0.65,
+    "nii": 0.86,
+    "rii": 0.64,
+    "total": 0.57
+   }
   },
   {
    "name": "Hotel Polo Towers",
    "slug": "hotel-polo-towers-ipo",
-   "open": "2026-12-17",
-   "close": "2026-12-21",
-   "listing": "2026-12-24",
+   "open": "2026-12-21",
+   "close": "2026-12-22",
+   "listing": "2026-12-17",
    "band": [
     255.0,
     268.0
    ],
    "lot": 55,
-   "size": 418.0,
+   "size": 250.0,
+   "status": "upcoming",
+   "gmp": {
+    "ipowatch": 0.0
+   },
+   "subs": {
+    "qib": 0.0,
+    "snii": 0.01,
+    "bnii": 0.22,
+    "nii": 0.15,
+    "rii": 0.03,
+    "total": 0.05
+   }
+  },
+  {
+   "name": "Ujin Pharma",
+   "slug": "ujin-pharma-ipo",
+   "open": "2026-12-21",
+   "close": "2026-12-22",
+   "listing": "2026-12-17",
+   "band": [
+    145.0,
+    153.0
+   ],
+   "lot": 90,
+   "size": 181.6,
+   "status": "upcoming",
+   "gmp": {
+    "ipowatch": 5.0,
+    "investorgain": 5.0
+   },
+   "subs": {
+    "qib": 0.17,
+    "snii": 0.1,
+    "bnii": 1.41,
+    "nii": 0.97,
+    "rii": 0.15,
+    "total": 0.33
+   }
+  },
+  {
+   "name": "Appl Containers",
+   "slug": "appl-containers-ipo",
+   "open": "2026-12-21",
+   "close": "2026-12-22",
+   "listing": "2026-12-17",
+   "band": [
+    774.0,
+    819.0
+   ],
+   "lot": 18,
+   "size": 100.74,
+   "status": "upcoming",
+   "gmp": {
+    "ipowatch": 24.0,
+    "investorgain": 26.0
+   },
+   "subs": {
+    "qib": 10.71,
+    "snii": 0.13,
+    "bnii": 0.06,
+    "nii": 0.08,
+    "rii": 0.19,
+    "total": 3.17
+   }
+  },
+  {
+   "name": "NDR InvIT Trust InvIT",
+   "slug": "ndr-invit-trust-invit",
+   "open": "2026-12-22",
+   "close": "2026-12-28",
+   "listing": "2026-12-17",
+   "band": [
+    750.0,
+    750.0
+   ],
+   "lot": 18,
+   "size": 103.0,
    "status": "upcoming",
    "gmp": {
     "ipowatch": 0.0
@@ -131,15 +177,15 @@
   {
    "name": "Anjali Labtech",
    "slug": "anjali-labtech-ipo",
-   "open": "2026-12-18",
-   "close": "2026-12-22",
-   "listing": "2026-12-28",
+   "open": "2026-12-22",
+   "close": "2026-12-23",
+   "listing": "2026-12-17",
    "band": [
-    512.0,
-    539.0
+    1100.0,
+    1100.0
    ],
-   "lot": 27,
-   "size": 925.0,
+   "lot": 18,
+   "size": 27.0,
    "status": "upcoming",
    "gmp": {
     "ipowatch": 300.0,
@@ -148,17 +194,17 @@
    "subs": null
   },
   {
-   "name": "NDR InvIT Trust InvIT",
-   "slug": "ndr-invit-trust-invit",
-   "open": "2026-12-18",
-   "close": "2026-12-22",
-   "listing": "2026-12-31",
+   "name": "Krishna Buildspace",
+   "slug": "krishna-buildspace-ipo",
+   "open": "2026-12-24",
+   "close": "2026-12-28",
+   "listing": "2026-12-17",
    "band": [
-    144.0,
-    145.0
+    129.0,
+    136.0
    ],
-   "lot": 103,
-   "size": 450.0,
+   "lot": 110,
+   "size": 122.4,
    "status": "upcoming",
    "gmp": {
     "ipowatch": 0.0
@@ -166,16 +212,32 @@
    "subs": null
   },
   {
+   "name": "Sagar Defence Engineering",
+   "slug": "sagar-defence-engineering-ipo",
+   "open": "2026-12-24",
+   "close": "2026-12-28",
+   "listing": "2026-12-17",
+   "band": [
+    92.0,
+    98.0
+   ],
+   "lot": 152,
+   "size": 1200.0,
+   "status": "upcoming",
+   "gmp": {},
+   "subs": null
+  },
+  {
    "name": "Supreet Chemicals",
    "slug": "supreet-chemicals-ipo",
-   "open": "2026-12-22",
-   "close": "2026-12-24",
-   "listing": "2026-12-30",
+   "open": "2026-12-24",
+   "close": "2026-12-28",
+   "listing": "2026-12-17",
    "band": [
-    null,
-    null
+    134.0,
+    142.0
    ],
-   "lot": null,
+   "lot": 105,
    "size": 400.0,
    "status": "upcoming",
    "gmp": {
@@ -184,89 +246,17 @@
    "subs": null
   },
   {
-   "name": "Krishna Buildspace",
-   "slug": "krishna-buildspace-ipo",
-   "open": "2026-12-22",
-   "close": "2026-12-24",
-   "listing": "2026-12-30",
-   "band": [
-    null,
-    null
-   ],
-   "lot": null,
-   "size": null,
-   "status": "upcoming",
-   "gmp": {
-    "ipowatch": 0.0
-   },
-   "subs": null
-  },
-  {
-   "name": "Encube Ethicals",
-   "slug": "encube-ethicals-ipo",
-   "open": "2026-12-03",
-   "close": "2026-12-07",
-   "listing": "2026-12-10",
-   "band": [
-    625.0,
-    657.0
-   ],
-   "lot": 22,
-   "size": 2830.79,
-   "status": "closed",
-   "gmp": {
-    "investorgain": 213.0,
-    "ipowatch": 229.0
-   },
-   "subs": {
-    "total": 85.96,
-    "qib": 237.95,
-    "nii": 66.15,
-    "rii": 8.31,
-    "snii": 43.21,
-    "bnii": 77.62,
-    "emp": 6.19
-   }
-  },
-  {
-   "name": "Tmc Transformers (India)",
-   "slug": "tmc-transformers-india-ipo",
-   "open": "2026-12-04",
-   "close": "2026-12-08",
-   "listing": "2026-12-11",
-   "band": [
-    611.0,
-    642.0
-   ],
-   "lot": 23,
-   "size": 550.0,
-   "status": "closed",
-   "gmp": {
-    "investorgain": 14.0,
-    "ipowatch": 13.0
-   },
-   "subs": {
-    "total": 3.5,
-    "qib": 1.98,
-    "nii": 5.33,
-    "rii": 5.35,
-    "snii": 4.87,
-    "bnii": 5.56,
-    "emp": 1.68
-   }
-  },
-  {
    "name": "Travelstack Tech",
    "slug": "travelstack-tech-ipo",
-   "open": "2026-12-04",
-   "close": "2026-12-08",
+   "open": "2026-12-08",
+   "close": "2026-12-09",
    "listing": "2026-12-11",
    "band": [
-    166.0,
-    175.0
+    662.65,
+    662.65
    ],
-   "lot": 85,
-   "size": 662.65,
+   "lot": 4,
+   "size": 85.0,
    "status": "closed",
    "gmp": {
     "investorgain": 2.5,
@@ -284,15 +274,15 @@
   {
    "name": "Integris Medtech",
    "slug": "integris-medtech-ipo",
-   "open": "2026-12-04",
-   "close": "2026-12-08",
+   "open": "2026-12-08",
+   "close": "2026-12-09",
    "listing": "2026-12-11",
    "band": [
-    450.0,
-    473.0
+    1112.6,
+    1112.6
    ],
-   "lot": 31,
-   "size": 1112.6,
+   "lot": 4,
+   "size": 31.0,
    "status": "closed",
    "gmp": {
     "investorgain": 12.0,
@@ -308,17 +298,44 @@
    }
   },
   {
+   "name": "Tmc Transformers (India)",
+   "slug": "tmc-transformers-india-ipo",
+   "open": "2026-12-08",
+   "close": "2026-12-09",
+   "listing": "2026-12-11",
+   "band": [
+    550.0,
+    550.0
+   ],
+   "lot": 4,
+   "size": 23.0,
+   "status": "closed",
+   "gmp": {
+    "investorgain": 14.0,
+    "ipowatch": 13.0
+   },
+   "subs": {
+    "total": 3.5,
+    "qib": 1.98,
+    "nii": 5.33,
+    "rii": 5.35,
+    "snii": 4.87,
+    "bnii": 5.56,
+    "emp": 1.68
+   }
+  },
+  {
    "name": "Gujarat Victory Forging",
    "slug": "gujarat-victory-forging-ipo",
-   "open": "2026-12-07",
-   "close": "2026-12-09",
+   "open": "2026-12-09",
+   "close": "2026-12-10",
    "listing": "2026-12-14",
    "band": [
-    142.0,
-    152.0
+    281.2,
+    281.2
    ],
-   "lot": 98,
-   "size": 281.2,
+   "lot": 7,
+   "size": 98.0,
    "status": "closed",
    "gmp": {
     "investorgain": 0.5,
@@ -334,43 +351,17 @@
    }
   },
   {
-   "name": "Mehta Hitech",
-   "slug": "mehta-hitech-ipo",
-   "open": "2026-12-08",
-   "close": "2026-12-10",
-   "listing": "2026-12-15",
-   "band": [
-    225.0,
-    240.0
-   ],
-   "lot": 60,
-   "size": 153.24,
-   "status": "closed",
-   "gmp": {
-    "investorgain": 26.0,
-    "ipowatch": 24.0
-   },
-   "subs": {
-    "total": 83.03,
-    "qib": 65.14,
-    "snii": 142.98,
-    "bnii": 270.35,
-    "nii": 227.9,
-    "rii": 35.41
-   }
-  },
-  {
    "name": "Milestone Gears",
    "slug": "milestone-gears-ipo",
-   "open": "2026-12-08",
-   "close": "2026-12-10",
+   "open": "2026-12-10",
+   "close": "2026-12-11",
    "listing": "2026-12-15",
    "band": [
-    211.0,
-    222.0
+    975.0,
+    975.0
    ],
-   "lot": 67,
-   "size": 975.0,
+   "lot": 8,
+   "size": 67.0,
    "status": "closed",
    "gmp": {
     "investorgain": 6.0,
@@ -386,17 +377,43 @@
    }
   },
   {
+   "name": "Mehta Hitech",
+   "slug": "mehta-hitech-ipo",
+   "open": "2026-12-10",
+   "close": "2026-12-11",
+   "listing": "2026-12-15",
+   "band": [
+    153.24,
+    153.24
+   ],
+   "lot": 8,
+   "size": 60.0,
+   "status": "closed",
+   "gmp": {
+    "investorgain": 26.0,
+    "ipowatch": 24.0
+   },
+   "subs": {
+    "total": 83.03,
+    "qib": 65.14,
+    "snii": 142.98,
+    "bnii": 270.35,
+    "nii": 227.9,
+    "rii": 35.41
+   }
+  },
+  {
    "name": "Veritas Finance",
    "slug": "veritas-finance-ipo",
-   "open": "2026-12-09",
-   "close": "2026-12-11",
+   "open": "2026-12-11",
+   "close": "2026-12-14",
    "listing": "2026-12-16",
    "band": [
-    333.0,
-    351.0
+    1183.57,
+    1183.57
    ],
-   "lot": 42,
-   "size": 1183.57,
+   "lot": 9,
+   "size": 42.0,
    "status": "closed",
    "gmp": {
     "investorgain": 3.0,
@@ -414,15 +431,15 @@
   {
    "name": "InCred Holdings",
    "slug": "incred-holdings-ipo",
-   "open": "2026-12-09",
-   "close": "2026-12-11",
+   "open": "2026-12-11",
+   "close": "2026-12-14",
    "listing": "2026-12-16",
    "band": [
-    123.0,
-    130.0
+    1494.05,
+    1494.05
    ],
-   "lot": 115,
-   "size": 1494.05,
+   "lot": 9,
+   "size": 115.0,
    "status": "closed",
    "gmp": {
     "investorgain": -3.0,
@@ -440,15 +457,15 @@
   {
    "name": "Lalbaba Engineering",
    "slug": "lalbaba-engineering-ipo",
-   "open": "2026-12-10",
-   "close": "2026-12-14",
+   "open": "2026-12-14",
+   "close": "2026-12-15",
    "listing": "2026-12-17",
    "band": [
-    400.0,
-    422.0
+    967.0,
+    967.0
    ],
-   "lot": 35,
-   "size": 680.0,
+   "lot": 10,
+   "size": 35.0,
    "status": "closed",
    "gmp": {
     "ipowatch": 102.0,
@@ -466,15 +483,15 @@
   {
    "name": "Social Worth Technologies",
    "slug": "social-worth-technologies-ipo",
-   "open": "2026-12-10",
-   "close": "2026-12-14",
+   "open": "2026-12-14",
+   "close": "2026-12-15",
    "listing": "2026-12-17",
    "band": [
-    170.0,
-    179.0
+    1418.39,
+    1418.39
    ],
-   "lot": 83,
-   "size": 750.0,
+   "lot": 10,
+   "size": 83.0,
    "status": "closed",
    "gmp": {
     "investorgain": 1.6,
@@ -492,9 +509,9 @@
   {
    "name": "Atomberg Technologies",
    "slug": "atomberg-technologies-ipo",
-   "open": "2026-12-11",
-   "close": "2026-12-15",
-   "listing": "2026-12-18",
+   "open": "2026-12-15",
+   "close": "2026-12-16",
+   "listing": "2026-12-17",
    "band": [
     120.0,
     127.0
@@ -518,15 +535,15 @@
   {
    "name": "OYO",
    "slug": "oyo-ipo",
-   "open": "2026-12-11",
-   "close": "2026-12-15",
-   "listing": "2026-12-18",
+   "open": "2026-12-15",
+   "close": "2026-12-16",
+   "listing": "2026-12-17",
    "band": [
-    13.0,
-    13.0
+    3350.0,
+    3350.0
    ],
-   "lot": 1153,
-   "size": 3350.0,
+   "lot": 11,
+   "size": 1153.0,
    "status": "closed",
    "gmp": {
     "investorgain": 0.05
