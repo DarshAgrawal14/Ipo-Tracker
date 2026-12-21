@@ -1,38 +1,12 @@
 {
- "updated": "20 Dec 2026, 08:41 PM IST",
+ "updated": "21 Dec 2026, 03:33 PM IST",
  "ipos": [
-  {
-   "name": "Sillverton Industries",
-   "slug": "sillverton-industries-ipo",
-   "open": "2026-12-18",
-   "close": "2026-12-21",
-   "listing": "2026-12-20",
-   "band": [
-    68.0,
-    72.0
-   ],
-   "lot": 208,
-   "size": 255.8,
-   "status": "open",
-   "gmp": {
-    "investorgain": 6.0,
-    "ipowatch": 10.0
-   },
-   "subs": {
-    "total": 7.66,
-    "qib": 3.23,
-    "snii": 13.92,
-    "bnii": 18.17,
-    "nii": 16.75,
-    "rii": 6.3
-   }
-  },
   {
    "name": "Svatantra Microfin",
    "slug": "svatantra-microfin-ipo",
    "open": "2026-12-18",
    "close": "2026-12-21",
-   "listing": "2026-12-20",
+   "listing": "2026-12-21",
    "band": [
     104.0,
     110.0
@@ -54,29 +28,29 @@
    }
   },
   {
-   "name": "Carlsberg India",
-   "slug": "carlsberg-india-ipo",
-   "open": "2026-12-21",
-   "close": "2026-12-22",
-   "listing": "2026-12-20",
+   "name": "Sillverton Industries",
+   "slug": "sillverton-industries-ipo",
+   "open": "2026-12-18",
+   "close": "2026-12-21",
+   "listing": "2026-12-21",
    "band": [
-    404.0,
-    425.0
+    68.0,
+    72.0
    ],
-   "lot": 35,
-   "size": 3672.8,
-   "status": "upcoming",
+   "lot": 208,
+   "size": 255.8,
+   "status": "open",
    "gmp": {
-    "investorgain": 90.0,
-    "ipowatch": 100.0
+    "investorgain": 6.0,
+    "ipowatch": 10.0
    },
    "subs": {
-    "qib": 0.28,
-    "snii": 6.11,
-    "bnii": 5.11,
-    "nii": 5.44,
-    "rii": 2.15,
-    "total": 2.32
+    "total": 7.66,
+    "qib": 3.23,
+    "snii": 13.92,
+    "bnii": 18.17,
+    "nii": 16.75,
+    "rii": 6.3
    }
   },
   {
@@ -84,50 +58,24 @@
    "slug": "hotel-polo-towers-ipo",
    "open": "2026-12-21",
    "close": "2026-12-22",
-   "listing": "2026-12-20",
+   "listing": "2026-12-21",
    "band": [
     255.0,
     268.0
    ],
    "lot": 55,
    "size": 250.0,
-   "status": "upcoming",
+   "status": "open",
    "gmp": {
     "ipowatch": 0.0
    },
    "subs": {
-    "qib": 0.0,
-    "snii": 0.04,
-    "bnii": 0.35,
-    "nii": 0.25,
-    "rii": 0.07,
-    "total": 0.09
-   }
-  },
-  {
-   "name": "Ujin Pharma",
-   "slug": "ujin-pharma-ipo",
-   "open": "2026-12-21",
-   "close": "2026-12-22",
-   "listing": "2026-12-20",
-   "band": [
-    145.0,
-    153.0
-   ],
-   "lot": 90,
-   "size": 181.6,
-   "status": "upcoming",
-   "gmp": {
-    "ipowatch": 5.0,
-    "investorgain": 5.0
-   },
-   "subs": {
-    "qib": 2.76,
-    "snii": 0.7,
-    "bnii": 2.43,
-    "nii": 1.86,
-    "rii": 0.46,
-    "total": 1.42
+    "qib": 1.71,
+    "snii": 0.16,
+    "bnii": 1.95,
+    "nii": 1.35,
+    "rii": 0.29,
+    "total": 0.92
    }
   },
   {
@@ -135,25 +83,77 @@
    "slug": "appl-containers-ipo",
    "open": "2026-12-21",
    "close": "2026-12-22",
-   "listing": "2026-12-20",
+   "listing": "2026-12-21",
    "band": [
     774.0,
     819.0
    ],
    "lot": 18,
    "size": 100.74,
-   "status": "upcoming",
+   "status": "open",
    "gmp": {
     "ipowatch": 24.0,
     "investorgain": 26.0
    },
    "subs": {
-    "qib": 10.71,
-    "snii": 1.05,
-    "bnii": 0.54,
-    "nii": 0.71,
-    "rii": 1.04,
-    "total": 3.73
+    "qib": 11.75,
+    "snii": 10.09,
+    "bnii": 11.21,
+    "nii": 10.84,
+    "rii": 4.15,
+    "total": 7.75
+   }
+  },
+  {
+   "name": "Carlsberg India",
+   "slug": "carlsberg-india-ipo",
+   "open": "2026-12-21",
+   "close": "2026-12-22",
+   "listing": "2026-12-21",
+   "band": [
+    404.0,
+    425.0
+   ],
+   "lot": 35,
+   "size": 3672.8,
+   "status": "open",
+   "gmp": {
+    "investorgain": 90.0,
+    "ipowatch": 100.0
+   },
+   "subs": {
+    "qib": 101.69,
+    "snii": 30.26,
+    "bnii": 52.28,
+    "nii": 44.94,
+    "rii": 6.86,
+    "total": 42.11
+   }
+  },
+  {
+   "name": "Ujin Pharma",
+   "slug": "ujin-pharma-ipo",
+   "open": "2026-12-21",
+   "close": "2026-12-22",
+   "listing": "2026-12-21",
+   "band": [
+    145.0,
+    153.0
+   ],
+   "lot": 90,
+   "size": 181.6,
+   "status": "open",
+   "gmp": {
+    "ipowatch": 5.0,
+    "investorgain": 5.0
+   },
+   "subs": {
+    "qib": 8.53,
+    "snii": 11.82,
+    "bnii": 13.91,
+    "nii": 13.21,
+    "rii": 2.79,
+    "total": 6.66
    }
   },
   {
@@ -161,7 +161,7 @@
    "slug": "ndr-invit-trust-invit",
    "open": "2026-12-22",
    "close": "2026-12-28",
-   "listing": "2026-12-20",
+   "listing": "2026-12-21",
    "band": [
     144.0,
     145.0
@@ -174,7 +174,7 @@
    },
    "subs": {
     "qib": 0.0,
-    "nii": 0.1,
+    "nii": 0.51,
     "total": 0.01
    }
   },
@@ -183,7 +183,7 @@
    "slug": "anjali-labtech-ipo",
    "open": "2026-12-22",
    "close": "2026-12-23",
-   "listing": "2026-12-20",
+   "listing": "2026-12-21",
    "band": [
     512.0,
     539.0
@@ -196,12 +196,12 @@
     "investorgain": 303.0
    },
    "subs": {
-    "qib": 0.01,
-    "snii": 10.37,
-    "bnii": 5.5,
-    "nii": 7.12,
-    "rii": 3.12,
-    "total": 3.09
+    "qib": 0.22,
+    "snii": 45.6,
+    "bnii": 37.54,
+    "nii": 40.23,
+    "rii": 10.82,
+    "total": 14.09
    }
   },
   {
@@ -209,7 +209,7 @@
    "slug": "krishna-buildspace-ipo",
    "open": "2026-12-24",
    "close": "2026-12-28",
-   "listing": "2026-12-20",
+   "listing": "2026-12-21",
    "band": [
     129.0,
     136.0
@@ -223,27 +223,11 @@
    "subs": null
   },
   {
-   "name": "Sagar Defence Engineering",
-   "slug": "sagar-defence-engineering-ipo",
-   "open": "2026-12-24",
-   "close": "2026-12-28",
-   "listing": "2026-12-20",
-   "band": [
-    93.0,
-    98.0
-   ],
-   "lot": 152,
-   "size": 1200.0,
-   "status": "upcoming",
-   "gmp": {},
-   "subs": null
-  },
-  {
    "name": "Supreet Chemicals",
    "slug": "supreet-chemicals-ipo",
    "open": "2026-12-24",
    "close": "2026-12-28",
-   "listing": "2026-12-20",
+   "listing": "2026-12-21",
    "band": [
     134.0,
     142.0
@@ -257,72 +241,36 @@
    "subs": null
   },
   {
-   "name": "Transline Technologies",
-   "slug": "transline-technologies-ipo",
-   "open": "2026-12-30",
-   "close": "2026-12-31",
-   "listing": "2026-12-20",
+   "name": "Sagar Defence Engineering",
+   "slug": "sagar-defence-engineering-ipo",
+   "open": "2026-12-24",
+   "close": "2026-12-28",
+   "listing": "2026-12-21",
    "band": [
-    null,
-    null
+    93.0,
+    98.0
    ],
-   "lot": 28,
-   "size": null,
+   "lot": 152,
+   "size": 1200.0,
    "status": "upcoming",
    "gmp": {},
    "subs": null
   },
   {
-   "name": "Travelstack Tech",
-   "slug": "travelstack-tech-ipo",
-   "open": "2026-12-08",
-   "close": "2026-12-09",
-   "listing": "2026-12-11",
+   "name": "Transline Technologies",
+   "slug": "transline-technologies-ipo",
+   "open": "2026-12-30",
+   "close": "2026-12-31",
+   "listing": "2026-12-21",
    "band": [
-    662.65,
-    662.65
+    252.0,
+    265.0
    ],
-   "lot": 4,
-   "size": 85.0,
-   "status": "closed",
-   "gmp": {
-    "investorgain": 2.5,
-    "ipowatch": 0.0
-   },
-   "subs": {
-    "total": 0.96,
-    "qib": 1.42,
-    "nii": 0.12,
-    "rii": 0.81,
-    "snii": 0.17,
-    "bnii": 0.09
-   }
-  },
-  {
-   "name": "Integris Medtech",
-   "slug": "integris-medtech-ipo",
-   "open": "2026-12-08",
-   "close": "2026-12-09",
-   "listing": "2026-12-11",
-   "band": [
-    1112.6,
-    1112.6
-   ],
-   "lot": 4,
-   "size": 31.0,
-   "status": "closed",
-   "gmp": {
-    "investorgain": 12.0,
-    "ipowatch": 13.0
-   },
-   "subs": {
-    "total": 1.97,
-    "qib": 1.52,
-    "nii": 2.85,
-    "rii": 2.0,
-    "snii": 3.12,
-    "bnii": 2.72
-   }
+   "lot": 56,
+   "size": 429.07,
+   "status": "upcoming",
+   "gmp": {},
+   "subs": null
   },
   {
    "name": "Tmc Transformers (India)",
@@ -349,6 +297,32 @@
     "snii": 4.87,
     "bnii": 5.56,
     "emp": 1.68
+   }
+  },
+  {
+   "name": "Travelstack Tech",
+   "slug": "travelstack-tech-ipo",
+   "open": "2026-12-08",
+   "close": "2026-12-09",
+   "listing": "2026-12-11",
+   "band": [
+    662.65,
+    662.65
+   ],
+   "lot": 4,
+   "size": 85.0,
+   "status": "closed",
+   "gmp": {
+    "investorgain": 2.5,
+    "ipowatch": 0.0
+   },
+   "subs": {
+    "total": 0.96,
+    "qib": 1.42,
+    "nii": 0.12,
+    "rii": 0.81,
+    "snii": 0.17,
+    "bnii": 0.09
    }
   },
   {
