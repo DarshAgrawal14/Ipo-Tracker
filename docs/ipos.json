@@ -1,5 +1,5 @@
 {
- "updated": "21 Dec 2026, 03:33 PM IST",
+ "updated": "22 Dec 2026, 01:23 AM IST",
  "ipos": [
   {
    "name": "Svatantra Microfin",
@@ -8,11 +8,11 @@
    "close": "2026-12-21",
    "listing": "2026-12-21",
    "band": [
-    104.0,
-    110.0
+    2115.0,
+    2115.0
    ],
-   "lot": 136,
-   "size": 1366.21,
+   "lot": 16,
+   "size": 136.0,
    "status": "open",
    "gmp": {
     "investorgain": 1.0,
@@ -34,11 +34,11 @@
    "close": "2026-12-21",
    "listing": "2026-12-21",
    "band": [
-    68.0,
-    72.0
+    425.0,
+    425.0
    ],
-   "lot": 208,
-   "size": 255.8,
+   "lot": 16,
+   "size": 208.0,
    "status": "open",
    "gmp": {
     "investorgain": 6.0,
@@ -60,22 +60,22 @@
    "close": "2026-12-22",
    "listing": "2026-12-21",
    "band": [
-    255.0,
-    268.0
+    418.0,
+    418.0
    ],
-   "lot": 55,
-   "size": 250.0,
+   "lot": 17,
+   "size": 55.0,
    "status": "open",
    "gmp": {
     "ipowatch": 0.0
    },
    "subs": {
-    "qib": 1.71,
-    "snii": 0.16,
-    "bnii": 1.95,
-    "nii": 1.35,
-    "rii": 0.29,
-    "total": 0.92
+    "qib": 2.14,
+    "snii": 0.22,
+    "bnii": 2.18,
+    "nii": 1.53,
+    "rii": 0.36,
+    "total": 1.12
    }
   },
   {
@@ -85,23 +85,23 @@
    "close": "2026-12-22",
    "listing": "2026-12-21",
    "band": [
-    774.0,
-    819.0
+    306.72,
+    306.72
    ],
-   "lot": 18,
-   "size": 100.74,
+   "lot": 17,
+   "size": 18.0,
    "status": "open",
    "gmp": {
     "ipowatch": 24.0,
     "investorgain": 26.0
    },
    "subs": {
-    "qib": 11.75,
-    "snii": 10.09,
-    "bnii": 11.21,
-    "nii": 10.84,
-    "rii": 4.15,
-    "total": 7.75
+    "qib": 12.43,
+    "snii": 11.23,
+    "bnii": 12.17,
+    "nii": 11.86,
+    "rii": 4.91,
+    "total": 8.55
    }
   },
   {
@@ -111,23 +111,23 @@
    "close": "2026-12-22",
    "listing": "2026-12-21",
    "band": [
-    404.0,
-    425.0
+    3672.8,
+    3672.8
    ],
-   "lot": 35,
-   "size": 3672.8,
+   "lot": 17,
+   "size": 35.0,
    "status": "open",
    "gmp": {
     "investorgain": 90.0,
     "ipowatch": 100.0
    },
    "subs": {
-    "qib": 101.69,
-    "snii": 30.26,
-    "bnii": 52.28,
-    "nii": 44.94,
-    "rii": 6.86,
-    "total": 42.11
+    "qib": 178.0,
+    "snii": 32.29,
+    "bnii": 53.71,
+    "nii": 46.57,
+    "rii": 7.84,
+    "total": 64.75
    }
   },
   {
@@ -137,23 +137,23 @@
    "close": "2026-12-22",
    "listing": "2026-12-21",
    "band": [
-    145.0,
-    153.0
+    293.02,
+    293.02
    ],
-   "lot": 90,
-   "size": 181.6,
+   "lot": 17,
+   "size": 90.0,
    "status": "open",
    "gmp": {
     "ipowatch": 5.0,
     "investorgain": 5.0
    },
    "subs": {
-    "qib": 8.53,
-    "snii": 11.82,
-    "bnii": 13.91,
-    "nii": 13.21,
-    "rii": 2.79,
-    "total": 6.66
+    "qib": 14.38,
+    "snii": 15.22,
+    "bnii": 16.92,
+    "nii": 16.35,
+    "rii": 4.15,
+    "total": 9.69
    }
   },
   {
@@ -163,18 +163,18 @@
    "close": "2026-12-28",
    "listing": "2026-12-21",
    "band": [
-    144.0,
-    145.0
+    750.0,
+    750.0
    ],
-   "lot": 103,
-   "size": 450.0,
+   "lot": 18,
+   "size": 103.0,
    "status": "upcoming",
    "gmp": {
     "ipowatch": 0.0
    },
    "subs": {
     "qib": 0.0,
-    "nii": 0.51,
+    "nii": 0.54,
     "total": 0.01
    }
   },
@@ -185,23 +185,23 @@
    "close": "2026-12-23",
    "listing": "2026-12-21",
    "band": [
-    512.0,
-    539.0
+    1100.0,
+    1100.0
    ],
-   "lot": 27,
-   "size": 925.0,
+   "lot": 18,
+   "size": 27.0,
    "status": "upcoming",
    "gmp": {
     "ipowatch": 300.0,
     "investorgain": 303.0
    },
    "subs": {
-    "qib": 0.22,
-    "snii": 45.6,
-    "bnii": 37.54,
-    "nii": 40.23,
-    "rii": 10.82,
-    "total": 14.09
+    "qib": 0.23,
+    "snii": 51.51,
+    "bnii": 43.25,
+    "nii": 46.01,
+    "rii": 11.99,
+    "total": 15.92
    }
   },
   {
@@ -214,8 +214,8 @@
     129.0,
     136.0
    ],
-   "lot": 110,
-   "size": 122.4,
+   "lot": 22,
+   "size": 110.0,
    "status": "upcoming",
    "gmp": {
     "ipowatch": 0.0
@@ -229,11 +229,11 @@
    "close": "2026-12-28",
    "listing": "2026-12-21",
    "band": [
-    134.0,
-    142.0
+    400.0,
+    400.0
    ],
-   "lot": 105,
-   "size": 400.0,
+   "lot": 22,
+   "size": 105.0,
    "status": "upcoming",
    "gmp": {
     "ipowatch": 0.0
@@ -247,11 +247,11 @@
    "close": "2026-12-28",
    "listing": "2026-12-21",
    "band": [
-    93.0,
-    98.0
+    3409.29,
+    3409.29
    ],
-   "lot": 152,
-   "size": 1200.0,
+   "lot": 22,
+   "size": 153.0,
    "status": "upcoming",
    "gmp": {},
    "subs": null
@@ -263,11 +263,11 @@
    "close": "2026-12-31",
    "listing": "2026-12-21",
    "band": [
-    252.0,
-    265.0
+    429.07,
+    429.07
    ],
-   "lot": 56,
-   "size": 429.07,
+   "lot": 28,
+   "size": 56.0,
    "status": "upcoming",
    "gmp": {},
    "subs": null
