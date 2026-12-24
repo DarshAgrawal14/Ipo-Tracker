@@ -1,5 +1,5 @@
 {
- "updated": "24 Dec 2026, 03:19 PM IST",
+ "updated": "24 Dec 2026, 10:30 PM IST",
  "ipos": [
   {
    "name": "NDR InvIT Trust InvIT",
@@ -40,12 +40,12 @@
     "ipowatch": 0.0
    },
    "subs": {
-    "qib": 11.82,
-    "snii": 55.63,
-    "bnii": 115.68,
-    "nii": 95.66,
-    "rii": 13.19,
-    "total": 30.47
+    "qib": 29.01,
+    "snii": 76.97,
+    "bnii": 149.9,
+    "nii": 125.59,
+    "rii": 20.07,
+    "total": 45.24
    }
   },
   {
@@ -65,12 +65,12 @@
     "ipowatch": 0.0
    },
    "subs": {
-    "qib": 1.19,
-    "snii": 9.96,
-    "bnii": 5.17,
-    "nii": 6.76,
-    "rii": 5.38,
-    "total": 4.48
+    "qib": 1.9,
+    "snii": 14.2,
+    "bnii": 7.95,
+    "nii": 10.03,
+    "rii": 7.65,
+    "total": 6.52
    }
   },
   {
@@ -88,12 +88,12 @@
    "status": "open",
    "gmp": {},
    "subs": {
-    "qib": 1.42,
-    "snii": 1.84,
-    "bnii": 1.06,
-    "nii": 1.32,
-    "rii": 2.37,
-    "total": 1.56
+    "qib": 1.47,
+    "snii": 2.63,
+    "bnii": 1.42,
+    "nii": 1.82,
+    "rii": 2.98,
+    "total": 1.84
    }
   },
   {
