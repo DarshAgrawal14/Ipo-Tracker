@@ -1,12 +1,12 @@
 {
- "updated": "24 Dec 2026, 10:30 PM IST",
+ "updated": "25 Dec 2026, 03:22 PM IST",
  "ipos": [
   {
    "name": "NDR InvIT Trust InvIT",
    "slug": "ndr-invit-trust-invit",
    "open": "2026-12-22",
    "close": "2026-12-28",
-   "listing": "2026-12-24",
+   "listing": "2026-12-25",
    "band": [
     750.0,
     750.0
@@ -28,7 +28,7 @@
    "slug": "supreet-chemicals-ipo",
    "open": "2026-12-24",
    "close": "2026-12-28",
-   "listing": "2026-12-24",
+   "listing": "2026-12-25",
    "band": [
     400.0,
     400.0
@@ -53,7 +53,7 @@
    "slug": "krishna-buildspace-ipo",
    "open": "2026-12-24",
    "close": "2026-12-28",
-   "listing": "2026-12-24",
+   "listing": "2026-12-25",
    "band": [
     129.0,
     136.0
@@ -78,7 +78,7 @@
    "slug": "sagar-defence-engineering-ipo",
    "open": "2026-12-24",
    "close": "2026-12-28",
-   "listing": "2026-12-24",
+   "listing": "2026-12-25",
    "band": [
     3409.29,
     3409.29
@@ -97,27 +97,11 @@
    }
   },
   {
-   "name": "Transline Technologies",
-   "slug": "transline-technologies-ipo",
-   "open": "2026-12-30",
-   "close": "2026-12-31",
-   "listing": "2026-12-24",
-   "band": [
-    429.07,
-    429.07
-   ],
-   "lot": 28,
-   "size": 56.0,
-   "status": "upcoming",
-   "gmp": {},
-   "subs": null
-  },
-  {
    "name": "Oswal Cables",
    "slug": "oswal-cables-ipo",
    "open": "2026-12-30",
    "close": "2026-12-31",
-   "listing": "2026-12-24",
+   "listing": "2026-12-25",
    "band": [
     435.0,
     435.0
@@ -129,11 +113,27 @@
    "subs": null
   },
   {
+   "name": "Transline Technologies",
+   "slug": "transline-technologies-ipo",
+   "open": "2026-12-30",
+   "close": "2026-12-31",
+   "listing": "2026-12-25",
+   "band": [
+    429.07,
+    429.07
+   ],
+   "lot": 28,
+   "size": 56.0,
+   "status": "upcoming",
+   "gmp": {},
+   "subs": null
+  },
+  {
    "name": "Shriram Food Industry",
    "slug": "shriram-food-industry-ipo",
    "open": "2026-12-30",
    "close": "2026-12-31",
-   "listing": "2026-12-24",
+   "listing": "2026-12-25",
    "band": [
     150.43,
     150.43
@@ -275,32 +275,6 @@
    }
   },
   {
-   "name": "Social Worth Technologies",
-   "slug": "social-worth-technologies-ipo",
-   "open": "2026-12-14",
-   "close": "2026-12-15",
-   "listing": "2026-12-17",
-   "band": [
-    1418.39,
-    1418.39
-   ],
-   "lot": 10,
-   "size": 83.0,
-   "status": "closed",
-   "gmp": {
-    "investorgain": 1.6,
-    "ipowatch": 1.5
-   },
-   "subs": {
-    "total": 2.85,
-    "qib": 7.3,
-    "snii": 1.22,
-    "bnii": 2.62,
-    "nii": 2.15,
-    "rii": 0.61
-   }
-  },
-  {
    "name": "Lalbaba Engineering",
    "slug": "lalbaba-engineering-ipo",
    "open": "2026-12-14",
@@ -324,6 +298,32 @@
     "bnii": 77.63,
     "nii": 70.77,
     "rii": 16.92
+   }
+  },
+  {
+   "name": "Social Worth Technologies",
+   "slug": "social-worth-technologies-ipo",
+   "open": "2026-12-14",
+   "close": "2026-12-15",
+   "listing": "2026-12-17",
+   "band": [
+    1418.39,
+    1418.39
+   ],
+   "lot": 10,
+   "size": 83.0,
+   "status": "closed",
+   "gmp": {
+    "investorgain": 1.6,
+    "ipowatch": 1.5
+   },
+   "subs": {
+    "total": 2.85,
+    "qib": 7.3,
+    "snii": 1.22,
+    "bnii": 2.62,
+    "nii": 2.15,
+    "rii": 0.61
    }
   },
   {
@@ -451,31 +451,6 @@
    }
   },
   {
-   "name": "Hotel Polo Towers",
-   "slug": "hotel-polo-towers-ipo",
-   "open": "2026-12-21",
-   "close": "2026-12-22",
-   "listing": "2026-12-24",
-   "band": [
-    418.0,
-    418.0
-   ],
-   "lot": 17,
-   "size": 55.0,
-   "status": "closed",
-   "gmp": {
-    "ipowatch": 0.0
-   },
-   "subs": {
-    "qib": 2.14,
-    "snii": 0.22,
-    "bnii": 2.18,
-    "nii": 1.53,
-    "rii": 0.36,
-    "total": 1.12
-   }
-  },
-  {
    "name": "Carlsberg India",
    "slug": "carlsberg-india-ipo",
    "open": "2026-12-21",
@@ -499,6 +474,31 @@
     "nii": 46.57,
     "rii": 7.84,
     "total": 64.75
+   }
+  },
+  {
+   "name": "Hotel Polo Towers",
+   "slug": "hotel-polo-towers-ipo",
+   "open": "2026-12-21",
+   "close": "2026-12-22",
+   "listing": "2026-12-24",
+   "band": [
+    418.0,
+    418.0
+   ],
+   "lot": 17,
+   "size": 55.0,
+   "status": "closed",
+   "gmp": {
+    "ipowatch": 0.0
+   },
+   "subs": {
+    "qib": 2.14,
+    "snii": 0.22,
+    "bnii": 2.18,
+    "nii": 1.53,
+    "rii": 0.36,
+    "total": 1.12
    }
   },
   {
@@ -532,7 +532,7 @@
    "slug": "anjali-labtech-ipo",
    "open": "2026-12-22",
    "close": "2026-12-23",
-   "listing": "2026-12-24",
+   "listing": "2026-12-25",
    "band": [
     1100.0,
     1100.0
