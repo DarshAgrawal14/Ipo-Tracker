@@ -1,12 +1,12 @@
 {
- "updated": "27 Dec 2026, 10:17 PM IST",
+ "updated": "28 Dec 2026, 04:19 PM IST",
  "ipos": [
   {
    "name": "NDR InvIT Trust InvIT",
    "slug": "ndr-invit-trust-invit",
    "open": "2026-12-22",
    "close": "2026-12-28",
-   "listing": "2026-12-27",
+   "listing": "2026-12-28",
    "band": [
     144.0,
     145.0
@@ -28,7 +28,7 @@
    "slug": "supreet-chemicals-ipo",
    "open": "2026-12-24",
    "close": "2026-12-28",
-   "listing": "2026-12-27",
+   "listing": "2026-12-28",
    "band": [
     134.0,
     142.0
@@ -53,7 +53,7 @@
    "slug": "krishna-buildspace-ipo",
    "open": "2026-12-24",
    "close": "2026-12-28",
-   "listing": "2026-12-27",
+   "listing": "2026-12-28",
    "band": [
     129.0,
     136.0
@@ -78,7 +78,7 @@
    "slug": "sagar-defence-engineering-ipo",
    "open": "2026-12-24",
    "close": "2026-12-28",
-   "listing": "2026-12-27",
+   "listing": "2026-12-28",
    "band": [
     93.0,
     98.0
@@ -101,7 +101,7 @@
    "slug": "oswal-cables-ipo",
    "open": "2026-12-30",
    "close": "2026-12-31",
-   "listing": "2026-12-27",
+   "listing": "2026-12-28",
    "band": [
     435.0,
     435.0
@@ -110,14 +110,21 @@
    "size": 141.0,
    "status": "upcoming",
    "gmp": {},
-   "subs": null
+   "subs": {
+    "qib": 0.04,
+    "snii": 0.45,
+    "bnii": 0.32,
+    "nii": 0.36,
+    "rii": 0.52,
+    "total": 0.31
+   }
   },
   {
    "name": "Transline Technologies",
    "slug": "transline-technologies-ipo",
    "open": "2026-12-30",
    "close": "2026-12-31",
-   "listing": "2026-12-27",
+   "listing": "2026-12-28",
    "band": [
     252.0,
     265.0
@@ -126,14 +133,21 @@
    "size": 429.07,
    "status": "upcoming",
    "gmp": {},
-   "subs": null
+   "subs": {
+    "qib": 0.66,
+    "snii": 0.98,
+    "bnii": 5.63,
+    "nii": 4.08,
+    "rii": 0.54,
+    "total": 1.33
+   }
   },
   {
    "name": "Shriram Food Industry",
    "slug": "shriram-food-industry-ipo",
    "open": "2026-12-30",
    "close": "2026-12-31",
-   "listing": "2026-12-27",
+   "listing": "2026-12-28",
    "band": [
     150.43,
     150.43
@@ -142,7 +156,14 @@
    "size": 260.0,
    "status": "upcoming",
    "gmp": {},
-   "subs": null
+   "subs": {
+    "qib": 15.2,
+    "snii": 0.94,
+    "bnii": 9.5,
+    "nii": 6.64,
+    "rii": 0.4,
+    "total": 2.36
+   }
   },
   {
    "name": "Gujarat Victory Forging",
@@ -532,13 +553,13 @@
    "slug": "anjali-labtech-ipo",
    "open": "2026-12-22",
    "close": "2026-12-23",
-   "listing": "2026-12-27",
+   "listing": "2026-12-28",
    "band": [
-    512.0,
-    539.0
+    1100.0,
+    1100.0
    ],
-   "lot": 27,
-   "size": 925.0,
+   "lot": 18,
+   "size": 27.0,
    "status": "closed",
    "gmp": {
     "ipowatch": 300.0,
