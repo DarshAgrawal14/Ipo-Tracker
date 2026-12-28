@@ -1,5 +1,5 @@
 {
- "updated": "28 Dec 2026, 04:19 PM IST",
+ "updated": "29 Dec 2026, 02:51 AM IST",
  "ipos": [
   {
    "name": "NDR InvIT Trust InvIT",
@@ -103,20 +103,20 @@
    "close": "2026-12-31",
    "listing": "2026-12-28",
    "band": [
-    435.0,
-    435.0
+    100.0,
+    106.0
    ],
-   "lot": 28,
-   "size": 141.0,
+   "lot": 141,
+   "size": 300.0,
    "status": "upcoming",
    "gmp": {},
    "subs": {
     "qib": 0.04,
-    "snii": 0.45,
-    "bnii": 0.32,
-    "nii": 0.36,
-    "rii": 0.52,
-    "total": 0.31
+    "snii": 0.5,
+    "bnii": 0.37,
+    "nii": 0.41,
+    "rii": 0.55,
+    "total": 0.33
    }
   },
   {
@@ -135,11 +135,11 @@
    "gmp": {},
    "subs": {
     "qib": 0.66,
-    "snii": 0.98,
-    "bnii": 5.63,
-    "nii": 4.08,
-    "rii": 0.54,
-    "total": 1.33
+    "snii": 1.14,
+    "bnii": 6.92,
+    "nii": 4.99,
+    "rii": 0.6,
+    "total": 1.56
    }
   },
   {
@@ -149,20 +149,20 @@
    "close": "2026-12-31",
    "listing": "2026-12-28",
    "band": [
-    150.43,
-    150.43
+    52.0,
+    57.0
    ],
-   "lot": 28,
-   "size": 260.0,
+   "lot": 260,
+   "size": 120.79,
    "status": "upcoming",
    "gmp": {},
    "subs": {
-    "qib": 15.2,
-    "snii": 0.94,
-    "bnii": 9.5,
-    "nii": 6.64,
-    "rii": 0.4,
-    "total": 2.36
+    "qib": 15.27,
+    "snii": 1.04,
+    "bnii": 11.15,
+    "nii": 7.78,
+    "rii": 0.44,
+    "total": 2.71
    }
   },
   {
