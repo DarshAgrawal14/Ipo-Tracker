@@ -1,5 +1,5 @@
 {
- "updated": "29 Dec 2026, 03:54 PM IST",
+ "updated": "29 Dec 2026, 11:43 PM IST",
  "ipos": [
   {
    "name": "Oswal Cables",
@@ -16,12 +16,12 @@
    "status": "upcoming",
    "gmp": {},
    "subs": {
-    "qib": 0.35,
-    "snii": 1.95,
-    "bnii": 1.15,
-    "nii": 1.42,
-    "rii": 1.59,
-    "total": 1.2
+    "qib": 0.46,
+    "snii": 2.42,
+    "bnii": 1.53,
+    "nii": 1.83,
+    "rii": 1.76,
+    "total": 1.41
    }
   },
   {
@@ -39,12 +39,12 @@
    "status": "upcoming",
    "gmp": {},
    "subs": {
-    "qib": 0.78,
-    "snii": 3.81,
-    "bnii": 10.29,
-    "nii": 8.13,
-    "rii": 2.02,
-    "total": 2.98
+    "qib": 0.79,
+    "snii": 4.57,
+    "bnii": 11.41,
+    "nii": 9.13,
+    "rii": 2.25,
+    "total": 3.31
    }
   },
   {
@@ -62,12 +62,12 @@
    "status": "upcoming",
    "gmp": {},
    "subs": {
-    "qib": 15.74,
-    "snii": 2.64,
-    "bnii": 17.46,
-    "nii": 12.52,
-    "rii": 2.0,
-    "total": 5.18
+    "qib": 15.81,
+    "snii": 3.11,
+    "bnii": 19.22,
+    "nii": 13.85,
+    "rii": 2.24,
+    "total": 5.74
    }
   },
   {
