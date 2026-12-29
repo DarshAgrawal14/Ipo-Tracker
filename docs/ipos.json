@@ -1,107 +1,12 @@
 {
- "updated": "29 Dec 2026, 02:51 AM IST",
+ "updated": "29 Dec 2026, 03:54 PM IST",
  "ipos": [
-  {
-   "name": "NDR InvIT Trust InvIT",
-   "slug": "ndr-invit-trust-invit",
-   "open": "2026-12-22",
-   "close": "2026-12-28",
-   "listing": "2026-12-28",
-   "band": [
-    144.0,
-    145.0
-   ],
-   "lot": 103,
-   "size": 450.0,
-   "status": "open",
-   "gmp": {
-    "ipowatch": 0.0
-   },
-   "subs": {
-    "qib": 1.69,
-    "nii": 0.81,
-    "total": 0.01
-   }
-  },
-  {
-   "name": "Supreet Chemicals",
-   "slug": "supreet-chemicals-ipo",
-   "open": "2026-12-24",
-   "close": "2026-12-28",
-   "listing": "2026-12-28",
-   "band": [
-    134.0,
-    142.0
-   ],
-   "lot": 105,
-   "size": 400.0,
-   "status": "open",
-   "gmp": {
-    "ipowatch": 0.0
-   },
-   "subs": {
-    "qib": 29.01,
-    "snii": 76.97,
-    "bnii": 149.9,
-    "nii": 125.59,
-    "rii": 20.07,
-    "total": 45.24
-   }
-  },
-  {
-   "name": "Krishna Buildspace",
-   "slug": "krishna-buildspace-ipo",
-   "open": "2026-12-24",
-   "close": "2026-12-28",
-   "listing": "2026-12-28",
-   "band": [
-    129.0,
-    136.0
-   ],
-   "lot": 110,
-   "size": 122.4,
-   "status": "open",
-   "gmp": {
-    "ipowatch": 0.0
-   },
-   "subs": {
-    "qib": 1.9,
-    "snii": 14.2,
-    "bnii": 7.95,
-    "nii": 10.03,
-    "rii": 7.65,
-    "total": 6.52
-   }
-  },
-  {
-   "name": "Sagar Defence Engineering",
-   "slug": "sagar-defence-engineering-ipo",
-   "open": "2026-12-24",
-   "close": "2026-12-28",
-   "listing": "2026-12-28",
-   "band": [
-    93.0,
-    98.0
-   ],
-   "lot": 152,
-   "size": 1200.0,
-   "status": "open",
-   "gmp": {},
-   "subs": {
-    "qib": 1.47,
-    "snii": 2.63,
-    "bnii": 1.42,
-    "nii": 1.82,
-    "rii": 2.98,
-    "total": 1.84
-   }
-  },
   {
    "name": "Oswal Cables",
    "slug": "oswal-cables-ipo",
    "open": "2026-12-30",
    "close": "2026-12-31",
-   "listing": "2026-12-28",
+   "listing": "2026-12-29",
    "band": [
     100.0,
     106.0
@@ -111,12 +16,12 @@
    "status": "upcoming",
    "gmp": {},
    "subs": {
-    "qib": 0.04,
-    "snii": 0.5,
-    "bnii": 0.37,
-    "nii": 0.41,
-    "rii": 0.55,
-    "total": 0.33
+    "qib": 0.35,
+    "snii": 1.95,
+    "bnii": 1.15,
+    "nii": 1.42,
+    "rii": 1.59,
+    "total": 1.2
    }
   },
   {
@@ -124,7 +29,7 @@
    "slug": "transline-technologies-ipo",
    "open": "2026-12-30",
    "close": "2026-12-31",
-   "listing": "2026-12-28",
+   "listing": "2026-12-29",
    "band": [
     252.0,
     265.0
@@ -134,12 +39,12 @@
    "status": "upcoming",
    "gmp": {},
    "subs": {
-    "qib": 0.66,
-    "snii": 1.14,
-    "bnii": 6.92,
-    "nii": 4.99,
-    "rii": 0.6,
-    "total": 1.56
+    "qib": 0.78,
+    "snii": 3.81,
+    "bnii": 10.29,
+    "nii": 8.13,
+    "rii": 2.02,
+    "total": 2.98
    }
   },
   {
@@ -147,7 +52,7 @@
    "slug": "shriram-food-industry-ipo",
    "open": "2026-12-30",
    "close": "2026-12-31",
-   "listing": "2026-12-28",
+   "listing": "2026-12-29",
    "band": [
     52.0,
     57.0
@@ -157,12 +62,12 @@
    "status": "upcoming",
    "gmp": {},
    "subs": {
-    "qib": 15.27,
-    "snii": 1.04,
-    "bnii": 11.15,
-    "nii": 7.78,
-    "rii": 0.44,
-    "total": 2.71
+    "qib": 15.74,
+    "snii": 2.64,
+    "bnii": 17.46,
+    "nii": 12.52,
+    "rii": 2.0,
+    "total": 5.18
    }
   },
   {
@@ -549,6 +454,28 @@
    }
   },
   {
+   "name": "NDR InvIT Trust InvIT",
+   "slug": "ndr-invit-trust-invit-ipo",
+   "open": "2026-12-22",
+   "close": "2026-12-28",
+   "listing": "2026-12-29",
+   "band": [
+    144.0,
+    145.0
+   ],
+   "lot": 103,
+   "size": 450.0,
+   "status": "closed",
+   "gmp": {
+    "ipowatch": 0.0
+   },
+   "subs": {
+    "qib": 1.69,
+    "nii": 0.81,
+    "total": 0.01
+   }
+  },
+  {
    "name": "Anjali Labtech",
    "slug": "anjali-labtech-ipo",
    "open": "2026-12-22",
@@ -572,6 +499,79 @@
     "nii": 127.41,
     "rii": 26.53,
     "total": 108.72
+   }
+  },
+  {
+   "name": "Supreet Chemicals",
+   "slug": "supreet-chemicals-ipo",
+   "open": "2026-12-24",
+   "close": "2026-12-28",
+   "listing": "2026-12-29",
+   "band": [
+    134.0,
+    142.0
+   ],
+   "lot": 105,
+   "size": 400.0,
+   "status": "closed",
+   "gmp": {
+    "ipowatch": 0.0
+   },
+   "subs": {
+    "qib": 29.01,
+    "snii": 76.97,
+    "bnii": 149.9,
+    "nii": 125.59,
+    "rii": 20.07,
+    "total": 45.24
+   }
+  },
+  {
+   "name": "Krishna Buildspace",
+   "slug": "krishna-buildspace-ipo",
+   "open": "2026-12-24",
+   "close": "2026-12-28",
+   "listing": "2026-12-29",
+   "band": [
+    129.0,
+    136.0
+   ],
+   "lot": 110,
+   "size": 122.4,
+   "status": "closed",
+   "gmp": {
+    "ipowatch": 0.0
+   },
+   "subs": {
+    "qib": 1.9,
+    "snii": 14.2,
+    "bnii": 7.95,
+    "nii": 10.03,
+    "rii": 7.65,
+    "total": 6.52
+   }
+  },
+  {
+   "name": "Sagar Defence Engineering",
+   "slug": "sagar-defence-engineering-ipo",
+   "open": "2026-12-24",
+   "close": "2026-12-28",
+   "listing": "2026-12-29",
+   "band": [
+    93.0,
+    98.0
+   ],
+   "lot": 152,
+   "size": 1200.0,
+   "status": "closed",
+   "gmp": {},
+   "subs": {
+    "qib": 1.47,
+    "snii": 2.63,
+    "bnii": 1.42,
+    "nii": 1.82,
+    "rii": 2.98,
+    "total": 1.84
    }
   }
  ]
