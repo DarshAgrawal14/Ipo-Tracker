@@ -1,75 +1,6 @@
 {
- "updated": "31 Dec 2026, 11:30 PM IST",
+ "updated": "01 Jan 2027, 04:10 PM IST",
  "ipos": [
-  {
-   "name": "Transline Technologies",
-   "slug": "transline-technologies-ipo",
-   "open": "2026-12-30",
-   "close": "2026-12-31",
-   "listing": "2026-12-31",
-   "band": [
-    252.0,
-    265.0
-   ],
-   "lot": 56,
-   "size": 429.07,
-   "status": "open",
-   "gmp": {},
-   "subs": {
-    "qib": 1.64,
-    "snii": 24.11,
-    "bnii": 42.58,
-    "nii": 36.42,
-    "rii": 7.85,
-    "total": 12.2
-   }
-  },
-  {
-   "name": "Oswal Cables",
-   "slug": "oswal-cables-ipo",
-   "open": "2026-12-30",
-   "close": "2026-12-31",
-   "listing": "2026-12-31",
-   "band": [
-    100.0,
-    106.0
-   ],
-   "lot": 141,
-   "size": 300.0,
-   "status": "open",
-   "gmp": {},
-   "subs": {
-    "qib": 1.46,
-    "snii": 13.99,
-    "bnii": 14.89,
-    "nii": 14.59,
-    "rii": 5.09,
-    "total": 6.09
-   }
-  },
-  {
-   "name": "Shriram Food Industry",
-   "slug": "shriram-food-industry-ipo",
-   "open": "2026-12-30",
-   "close": "2026-12-31",
-   "listing": "2026-12-31",
-   "band": [
-    52.0,
-    57.0
-   ],
-   "lot": 260,
-   "size": 120.79,
-   "status": "open",
-   "gmp": {},
-   "subs": {
-    "qib": 23.03,
-    "snii": 14.1,
-    "bnii": 29.97,
-    "nii": 24.68,
-    "rii": 7.36,
-    "total": 12.53
-   }
-  },
   {
    "name": "Gujarat Victory Forging",
    "slug": "gujarat-victory-forging-ipo",
@@ -458,7 +389,7 @@
    "slug": "ndr-invit-trust-invit-ipo",
    "open": "2026-12-22",
    "close": "2026-12-28",
-   "listing": "2026-12-31",
+   "listing": "2027-01-01",
    "band": [
     750.0,
     750.0
@@ -572,6 +503,75 @@
     "nii": 1.82,
     "rii": 2.98,
     "total": 1.84
+   }
+  },
+  {
+   "name": "Transline Technologies",
+   "slug": "transline-technologies-ipo",
+   "open": "2026-12-30",
+   "close": "2026-12-31",
+   "listing": "2027-01-01",
+   "band": [
+    252.0,
+    265.0
+   ],
+   "lot": 56,
+   "size": 429.07,
+   "status": "closed",
+   "gmp": {},
+   "subs": {
+    "qib": 1.64,
+    "snii": 24.11,
+    "bnii": 42.58,
+    "nii": 36.42,
+    "rii": 7.85,
+    "total": 12.2
+   }
+  },
+  {
+   "name": "Oswal Cables",
+   "slug": "oswal-cables-ipo",
+   "open": "2026-12-30",
+   "close": "2026-12-31",
+   "listing": "2027-01-01",
+   "band": [
+    100.0,
+    106.0
+   ],
+   "lot": 141,
+   "size": 300.0,
+   "status": "closed",
+   "gmp": {},
+   "subs": {
+    "qib": 1.46,
+    "snii": 13.99,
+    "bnii": 14.89,
+    "nii": 14.59,
+    "rii": 5.09,
+    "total": 6.09
+   }
+  },
+  {
+   "name": "Shriram Food Industry",
+   "slug": "shriram-food-industry-ipo",
+   "open": "2026-12-30",
+   "close": "2026-12-31",
+   "listing": "2027-01-01",
+   "band": [
+    52.0,
+    57.0
+   ],
+   "lot": 260,
+   "size": 120.79,
+   "status": "closed",
+   "gmp": {},
+   "subs": {
+    "qib": 23.03,
+    "snii": 14.1,
+    "bnii": 29.97,
+    "nii": 24.68,
+    "rii": 7.36,
+    "total": 12.53
    }
   }
  ]
